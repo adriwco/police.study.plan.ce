@@ -1284,18 +1284,21 @@ Faça nesta ordem:
 
 ---
 
-## 17. Outros concursos
+## 17. Outros concursos e trilha multicarreiras
 
-| Concurso | Aproveitamento | O que muda |
+Se o seu objetivo é ir prestando os concursos de **segurança pública** que forem aparecendo no Ceará (e no Brasil), a plataforma já está organizada em **trilhas selecionáveis** (botão **TRILHA** no Painel Geral e no Edital Verticalizado):
+
+| Trilha na plataforma | Módulos incluídos | Estratégia prática |
 |---|---|---|
-| **Polícia Penal CE** | ~85% | Entra Lei de Execução Penal; saem Contabilidade e Estatística |
-| **PM-CE** | ~70% | Entra legislação militar estadual; Direito Penal Militar |
-| **Guarda Municipal** | ~70% | Entra legislação municipal e Estatuto Geral das Guardas (Lei 13.022/2014) |
-| **PEFOCE (perito)** | ~50% | Exige conhecimento técnico da sua graduação |
-| **Polícias de outros estados / PF / PRF** | ~70% | Penal, Processo Penal e Constitucional praticamente idênticos |
-| **Concursos administrativos** | ~60% | Constitucional, Administrativo, Português, RLM e Informática se aproveitam inteiros |
+| **Núcleo Comum Policial** | `00` a `11`, `17`, `18`, `19` (Direitos Humanos) | Cobre ~75%–85% de qualquer edital policial. Estude este bloco primeiro, em ciclo contínuo |
+| **Polícia Civil CE (PCCE)** | `00` a `18` | Soma Legislação Estadual CE (`12`), Criminologia (`13`), Medicina Legal (`14`), Contabilidade (`15`) e Estatística (`16`) |
+| **Polícia Penal CE (PPCE)** | Núcleo + `12` (CE/Servidores) + `20` (**LEP — Lei 7.210/84**) | Aproveitamento de ~85%; saem Contabilidade, Estatística, Criminologia e Medicina Legal |
+| **Polícia Militar CE (PMCE)** | Núcleo + `12` (Constituição CE) + `21` (**CPM, CPPM, Estatuto 13.729/06 e Código Disciplinar 13.407/03**) | Aproveitamento de ~75%; foco forte em Direitos Humanos e Legislação Militar estadual |
+| **Guarda Municipal (CE)** | Núcleo + `22` (**Estatuto Geral das Guardas — Lei 13.022/14 + CTB**) | Aproveitamento de ~75%; no pós-edital some apenas a lei orgânica/estatuto do município |
+| **PF / PRF / Outros Estados** | Núcleo Comum (`00`–`11`, `17`–`19`) + específicos do órgão | Penal, Processo Penal, Constitucional, Administrativo, Português, RLM e Informática se aproveitam quase inteiros |
+| **Concursos administrativos** | `00`–`07`, `17` | Constitucional, Administrativo, Português, RLM e Informática se aproveitam inteiros |
 
-Os Ciclos 1 a 10 são investimento seguro para qualquer concurso policial. Só os Ciclos 11 a 13 são específicos da PCCE.
+**Regra de ouro multicarreiras:** mantenha o **Núcleo Comum** (`00`–`11` + `19` Direitos Humanos) rodando o tempo todo. Só ative os módulos específicos (`12`–`16`, `20`, `21` ou `22`) quando definir um foco prioritário ou quando o edital da força sair — assim você evolui em todas as frentes sem recomeçar do zero a cada prova.
 
 ---
 

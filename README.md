@@ -1,14 +1,13 @@
-# PCCE.ESTUDO — Plano de Estudos e Formação do Zero Absoluto
+# POLÍCIA.CE — Plano de Estudos Multicarreiras do Zero Absoluto
 
-> Plataforma aberta de formação jurídica, exata e técnica para o concurso de **Oficial Investigador da Polícia Civil do Ceará (PCCE · Banca CEV/UECE)** — estruturada em **19 módulos** e **272 aulas** escritas do zero absoluto, sem pré-requisitos.
+> Plataforma aberta de formação jurídica, exata e técnica para concursos de **segurança pública do Ceará** (**PCCE, Polícia Penal, PMCE e Guardas Municipais**) — estruturada em **23 módulos** e **295 aulas** escritas do zero absoluto, com **seletor de carreira-alvo** (Todas, Núcleo Comum, PCCE, Polícia Penal, PMCE e Guarda Municipal).
 
 **Aplicação online:** [https://adriwco.github.io/police.study.plan.ce/](https://adriwco.github.io/police.study.plan.ce/) · **Plano Diretor:** [GUIA-COMPLETO-PCCE.md](GUIA-COMPLETO-PCCE.md)
 
 | Eixo | Escopo | Métrica |
 | :--- | :--- | :--- |
-| **Cobertura Curricular** | Nivelamento, Básicas, Jurídico, Específicas, Redação e TAF | **19 módulos · 272 aulas** |
-| **Prova Objetiva (CEV/UECE)** | Jurídico (50q) · Básicas (30q) · Específicas (20q) | **100 questões** |
-| **Prova Discursiva** | Redação oficial / dissertação sobre segurança pública e Direito | **30 pontos** |
+| **Cobertura Curricular** | Nivelamento, Básicas, Jurídico, Direitos Humanos, Específicas por Carreira, Redação e TAF | **23 módulos · 295 aulas** |
+| **Trilhas Selecionáveis** | Todas · Núcleo Comum (~80% dos editais) · PCCE · Polícia Penal · PMCE · Guarda Municipal | **6 trilhas de estudo** |
 | **Sistema de Retenção** | Revisão espaçada automática pós-conclusão | **R1 (24h) · R2 (7d) · R3 (30d)** |
 | **Arquitetura de Interface** | Grade Suíça (`1px`), tríade tipográfica editorial e zero dependências de servidor | **WCAG AA · Offline-First** |
 
@@ -136,9 +135,13 @@ Cada uma das **272 aulas** segue rigorosamente uma estrutura em **9 seções pad
 | `14` | Medicina Legal | Específicas Técnicas | 11 | 05 questões (5%) |
 | `15` | Contabilidade Geral | Específicas Técnicas | 07 | 05 questões (5%) |
 | `16` | Estatística | Específicas Técnicas | 08 | 05 questões (5%) |
-| `17` | Redação Discursiva | Prova Discursiva | 04 | **30 pontos** |
-| `18` | Reta Final, Simulados e TAF | Preparação Final | 03 | Simulados + 4 testes físicos |
-| **Total** | **19 Módulos** | **5 Eixos** | **272** | **100 questões + 30 pts + TAF** |
+| `17` | Redação Discursiva | Redação & Reta Final | 04 | Discursiva · Núcleo Comum |
+| `18` | Reta Final, Simulados e TAF | Redação & Reta Final | 03 | Simulados + testes físicos |
+| `19` | Direitos Humanos | Bloco Jurídico | 06 | **Núcleo · PM / PP / GM / PF** |
+| `20` | Lei de Execução Penal (LEP) | Específicas por Carreira | 06 | **Polícia Penal CE (Lei 7.210/84)** |
+| `21` | Direito e Legislação Militar (PMCE) | Específicas por Carreira | 06 | **PMCE · CPM / CPPM / Leis CE** |
+| `22` | Estatuto das Guardas e Trânsito (GM) | Específicas por Carreira | 05 | **Guardas Municipais · Lei 13.022 + CTB** |
+| **Total** | **23 Módulos** | **6 Trilhas** | **295** | **Núcleo Comum + PCCE + PPCE + PMCE + GM** |
 
 ---
 
