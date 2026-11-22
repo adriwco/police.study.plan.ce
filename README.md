@@ -8,7 +8,8 @@
 | :--- | :--- | :--- |
 | **Cobertura Curricular** | Nivelamento, Básicas, Jurídico, Direitos Humanos, Específicas por Carreira, Redação e TAF | **23 módulos · 295 aulas** |
 | **Trilhas Selecionáveis** | Todas · Núcleo Comum (~80% dos editais) · PCCE · Polícia Penal · PMCE · Guarda Municipal | **6 trilhas de estudo** |
-| **Sistema de Retenção** | Revisão espaçada automática pós-conclusão | **R1 (24h) · R2 (7d) · R3 (30d)** |
+| **Sistema de Retenção** | Revisão espaçada automática pós-conclusão (com reforço de 3d quando < 50%) | **R1 (24h) · R7 (7d) · R30 (30d)** |
+| **Caderno de Erros & Simulado** | Classificação diagnóstica `E1–E6` + modo simulado cronometrado estilo banca | **FGV · Cebraspe · CEV/UECE · IDECAN** |
 | **Arquitetura de Interface** | Grade Suíça (`1px`), tríade tipográfica editorial e zero dependências de servidor | **WCAG AA · Offline-First** |
 
 ---
@@ -105,16 +106,7 @@ xychart-beta
 
 ## Matriz Curricular Completa
 
-Cada uma das **272 aulas** segue rigorosamente uma estrutura em **9 seções padronizadas**:
-1. **Por que isso importa** — situação concreta da atividade policial.
-2. **Explicação do zero** — conceito construído sem jargão prévio.
-3. **Palavras novas** — glossário técnico da aula.
-4. **O que diz a lei** — dispositivo normativo transcrito e traduzido linha por linha.
-5. **Exemplos** — aplicação em casos reais.
-6. **Não confunda** — quadro comparativo entre institutos próximos.
-7. **Como cai na prova** — padrão de cobrança da banca CEV/UECE.
-8. **Resumo** — síntese enxuta para revisão rápida.
-9. **Teste-se** — questões inéditas e de concurso com gabarito comentado e autoavaliação.
+As **295 aulas** foram escritas em linguagem direta para quem parte do zero, combinando explicação intuitiva, dispositivos de lei comentados, exemplos concretos, quadros comparativos ("Não confunda") e **autoavaliação comentada (`Teste-se`) integrada ao Caderno de Erros `E1–E6`** e ao **Modo Simulado** cronometrado.
 
 | Mód. | Disciplina | Bloco do Edital | Aulas | Peso na Prova |
 | :---: | :--- | :--- | :---: | :--- |

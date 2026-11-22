@@ -241,7 +241,7 @@ Você **não** precisa de muitos materiais. Precisa de:
 2. **Lei seca oficial** (gratuita: Planalto e Assembleia do Ceará).
 3. **Um banco de questões** com filtro por assunto e por banca.
 4. **Resumos/mapas** para revisão (os seus, ou materiais prontos que você já tenha).
-5. **Planilha de controle** (já existe: `Controle-Estudos-PCCE.xlsx`).
+5. **Controle integrado na plataforma:** Edital Verticalizado (R1/R7/R30), Caderno de Erros (E1–E6), Modo Simulado e Backup JSON.
 
 ---
 
@@ -1231,16 +1231,14 @@ Fontes: Agência Brasil, Fórum Brasileiro de Segurança Pública (Anuário), Ag
 
 ---
 
-## 15. Controle de progresso
+## 15. Controle de progresso na plataforma
 
-A planilha `Controle-Estudos-PCCE.xlsx` já existe (5 abas: LEIA-ME, PAINEL, ASSUNTOS, CADERNO DE ERROS, LOG DIÁRIO).
+Todo o controle de progresso já funciona direto na aplicação web (salvo localmente no navegador com exportação e restauração via **Backup JSON**):
 
-> **Ajuste necessário:** a planilha foi montada antes de se obter o Anexo I. Inclua os assuntos novos desta versão (LibreOffice, criptomoedas, Manual de Redação, Lei 14.735/2023, LGPD, as 25 leis especiais, crimes contra a incolumidade e a paz pública) e retire LC 98/2011 de Legislação Estadual.
-
-### 15.1 Aba ASSUNTOS
-
-Uma linha por assunto. Colunas principais: ID · Disciplina · Bloco · Assunto · Prioridade · Ciclo · Status (Não iniciado / Estudando / Estudado / Em revisão / **Dominado** / **Problema**) · Data do 1º estudo · Questões feitas · Certas · **% acerto** · R1 · R7 · R30 · Próxima revisão · Observação.
-Formatação: 🟩 ≥ 70% · 🟨 50–69% · 🟥 < 50%. **Abrir a planilha e ver todo o vermelho de uma vez é a sua lista de prioridade.**
+- **Painel Geral:** cobertura por bloco, constância dos últimos 28 dias, cronômetro Pomodoro e atalho para a próxima aula da trilha escolhida.
+- **Edital Verticalizado:** controle individual das aulas concluídas e dos ciclos **R1 (24h), R7 (7d) e R30 (30d)** filtrados por carreira-alvo.
+- **Agenda de Revisões e Caderno de Erros (E1–E6):** fila automática de revisões vencidas (com **reforço encurtado de 3 dias** quando o aproveitamento fica abaixo de 50%) + classificação das questões erradas por tipo de erro e diagnóstico do padrão dominante.
+- **Modo Simulado:** treino cronometrado com questões estilo banca (FGV, Cebraspe, CEV/UECE e IDECAN), histórico de tentativas e diagnóstico percentual por disciplina.
 
 ### 15.2 Classificação dos erros
 
