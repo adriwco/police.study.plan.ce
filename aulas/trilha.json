@@ -1511,6 +1511,153 @@
     }
    ],
    "pasta": "18-reta-final"
+  },
+  {
+   "id": "19",
+   "titulo": "Direitos Humanos",
+   "descricao": "Núcleo comum policial: DUDH, Pacto de São José, hierarquia de tratados, uso da força e Regras de Mandela.",
+   "pasta": "19-direitos-humanos",
+   "aulas": [
+    {
+     "id": "19-01",
+     "titulo": "Conceito, gerações e características dos Direitos Humanos",
+     "arquivo": "aulas/19-direitos-humanos/01-conceito-geracoes-e-caracteristicas.md"
+    },
+    {
+     "id": "19-02",
+     "titulo": "Declaração Universal dos Direitos Humanos (DUDH — 1948)",
+     "arquivo": "aulas/19-direitos-humanos/02-declaracao-universal-dudh.md"
+    },
+    {
+     "id": "19-03",
+     "titulo": "Pacto de São José da Costa Rica (CADH) e Sistema Interamericano",
+     "arquivo": "aulas/19-direitos-humanos/03-pacto-sao-jose-sistema-interamericano.md"
+    },
+    {
+     "id": "19-04",
+     "titulo": "Direitos Humanos na Constituição Federal (hierarquia dos tratados)",
+     "arquivo": "aulas/19-direitos-humanos/04-direitos-humanos-na-constituicao.md"
+    },
+    {
+     "id": "19-05",
+     "titulo": "Uso progressivo da força, algemas e Regras de Mandela",
+     "arquivo": "aulas/19-direitos-humanos/05-uso-da-forca-e-regras-de-mandela.md"
+    },
+    {
+     "id": "19-06",
+     "titulo": "Grupos vulneráveis, PNDH-3 e atuação policial",
+     "arquivo": "aulas/19-direitos-humanos/06-grupos-vulneraveis-e-atuacao-policial.md"
+    }
+   ]
+  },
+  {
+   "id": "20",
+   "titulo": "Lei de Execução Penal (LEP)",
+   "descricao": "Coração da Polícia Penal: classificação, remição, faltas disciplinares, RDD, estabelecimentos e progressão.",
+   "pasta": "20-execucao-penal",
+   "aulas": [
+    {
+     "id": "20-01",
+     "titulo": "LEP (Lei 7.210/84): objeto, classificação e exame criminológico",
+     "arquivo": "aulas/20-execucao-penal/01-objeto-classificacao-e-exame.md"
+    },
+    {
+     "id": "20-02",
+     "titulo": "Assistências, trabalho do preso e remição de pena",
+     "arquivo": "aulas/20-execucao-penal/02-assistencias-trabalho-e-remicao.md"
+    },
+    {
+     "id": "20-03",
+     "titulo": "Deveres, direitos e faltas disciplinares na LEP",
+     "arquivo": "aulas/20-execucao-penal/03-deveres-direitos-e-faltas-disciplinares.md"
+    },
+    {
+     "id": "20-04",
+     "titulo": "Sanções disciplinares, RDD e procedimento disciplinar",
+     "arquivo": "aulas/20-execucao-penal/04-sancoes-rdd-e-procedimento.md"
+    },
+    {
+     "id": "20-05",
+     "titulo": "Estabelecimentos penais na LEP",
+     "arquivo": "aulas/20-execucao-penal/05-estabelecimentos-penais.md"
+    },
+    {
+     "id": "20-06",
+     "titulo": "Progressão de regime, saída temporária e livramento condicional",
+     "arquivo": "aulas/20-execucao-penal/06-progressao-saida-temporaria-e-livramento.md"
+    }
+   ]
+  },
+  {
+   "id": "21",
+   "titulo": "Direito e Legislação Militar (PMCE)",
+   "descricao": "Base da PMCE e CBMCE: CPM, CPPM, Estatuto dos Militares CE (13.729/06), Código Disciplinar (13.407/03) e CGD.",
+   "pasta": "21-direito-militar-ce",
+   "aulas": [
+    {
+     "id": "21-01",
+     "titulo": "Hierarquia, disciplina e crime militar (art. 9º do CPM)",
+     "arquivo": "aulas/21-direito-militar-ce/01-hierarquia-disciplina-e-crime-militar.md"
+    },
+    {
+     "id": "21-02",
+     "titulo": "Crimes militares em espécie mais cobrados (CPM)",
+     "arquivo": "aulas/21-direito-militar-ce/02-crimes-militares-em-especie.md"
+    },
+    {
+     "id": "21-03",
+     "titulo": "Inquérito Policial Militar (IPM) e prisão em flagrante (CPPM)",
+     "arquivo": "aulas/21-direito-militar-ce/03-ipm-e-flagrante-cppm.md"
+    },
+    {
+     "id": "21-04",
+     "titulo": "Estatuto dos Militares do Ceará (Lei 13.729/2006): ingresso, carreira e deveres",
+     "arquivo": "aulas/21-direito-militar-ce/04-estatuto-militares-ce-lei-13729.md"
+    },
+    {
+     "id": "21-05",
+     "titulo": "Código Disciplinar dos Militares do CE (Lei 13.407/2003): transgressões e sanções",
+     "arquivo": "aulas/21-direito-militar-ce/05-codigo-disciplinar-ce-lei-13407.md"
+    },
+    {
+     "id": "21-06",
+     "titulo": "Processo administrativo disciplinar militar e CGD no Ceará",
+     "arquivo": "aulas/21-direito-militar-ce/06-processo-disciplinar-militar-e-cgd.md"
+    }
+   ]
+  },
+  {
+   "id": "22",
+   "titulo": "Estatuto das Guardas e Trânsito (GM)",
+   "descricao": "Base das Guardas Municipais CE: Lei 13.022/2014, decisões do STF e Código de Trânsito Brasileiro (CTB).",
+   "pasta": "22-guardas-municipais",
+   "aulas": [
+    {
+     "id": "22-01",
+     "titulo": "Estatuto Geral das Guardas Municipais (Lei 13.022/2014): princípios e competência geral",
+     "arquivo": "aulas/22-guardas-municipais/01-estatuto-guardas-principios-e-competencias.md"
+    },
+    {
+     "id": "22-02",
+     "titulo": "Competências específicas e decisões do STF sobre as Guardas Municipais",
+     "arquivo": "aulas/22-guardas-municipais/02-competencias-especificas-e-stf.md"
+    },
+    {
+     "id": "22-03",
+     "titulo": "Criação, controle, capacitação, porte de arma e prerrogativas (Lei 13.022/2014)",
+     "arquivo": "aulas/22-guardas-municipais/03-criacao-controle-porte-e-prerrogativas.md"
+    },
+    {
+     "id": "22-04",
+     "titulo": "Código de Trânsito Brasileiro (CTB): Sistema Nacional, normas de circulação e sinalização",
+     "arquivo": "aulas/22-guardas-municipais/04-ctb-sistema-normas-e-sinalizacao.md"
+    },
+    {
+     "id": "22-05",
+     "titulo": "CTB: infrações, penalidades e medidas administrativas",
+     "arquivo": "aulas/22-guardas-municipais/05-ctb-infracoes-penalidades-e-medidas.md"
+    }
+   ]
   }
  ]
 }

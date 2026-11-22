@@ -12,6 +12,8 @@ PASTAS = {
     "09": "09-penal-especial", "10": "10-processo-penal", "11": "11-legislacao-especial",
     "12": "12-legislacao-estadual", "13": "13-criminologia", "14": "14-medicina-legal",
     "15": "15-contabilidade", "16": "16-estatistica", "17": "17-redacao", "18": "18-reta-final",
+    "19": "19-direitos-humanos", "20": "20-execucao-penal",
+    "21": "21-direito-militar-ce", "22": "22-guardas-municipais",
 }
 
 trilha = json.load(open(CAMINHO_TRILHA, encoding="utf-8"))

@@ -4,21 +4,27 @@
 
 ## Para quem é
 
-Para quem **nunca estudou Direito**, não lembra a matemática da escola, nunca resolveu uma questão de concurso e quer chegar à aprovação para **Oficial Investigador da Polícia Civil do Ceará (PCCE)**.
+Para quem **nunca estudou Direito**, não lembra a matemática da escola, nunca resolveu uma questão de concurso e quer construir base sólida para concursos de **segurança pública no Ceará** — **PCCE, Polícia Penal (PPCE), PMCE e Guardas Municipais** (além de aproveitar a base para PF, PRF e polícias de outros estados).
 
 Se você se sente perdido lendo "fato típico", "inquérito" ou "eficácia contida", está no lugar certo. Aqui nada é dado como "óbvio".
 
 ## Como as aulas estão organizadas
 
-O curso é uma **trilha**. Os módulos estão na ordem em que você deve estudar, e cada módulo depende dos anteriores.
+O curso é uma **trilha multicarreiras**. Os módulos `00` a `11` + `17` a `19` formam o **Núcleo Comum Policial** (~75% a 85% de qualquer edital de segurança pública). Os módulos específicos adaptam sua preparação para cada força:
 
-| Módulo | O que você aprende | Por que nessa ordem |
+| Módulo | O que você aprende | Para quem é |
 |---|---|---|
-| 0 — Comece aqui | Como o curso funciona e como estudar | Sem método, você esquece tudo |
-| 1 — Alfabetização jurídica | A "língua" do Direito: o que é lei, como ler um artigo, quem é quem | Sem isso, nenhuma aula de Direito faz sentido |
-| 2 — Matemática do zero | Frações, porcentagem, regra de três | Base de Raciocínio Lógico e Estatística |
-| 3 a 16 | As matérias da prova, uma a uma | Seguindo os pré-requisitos |
-| 17 e 18 | Redação e reta final (simulados, TAF, demais fases) | Para quando a base estiver pronta |
+| 0 — Comece aqui | Como o curso funciona e como estudar | Todas as carreiras |
+| 1 — Alfabetização jurídica | A "língua" do Direito: o que é lei, como ler um artigo, quem é quem | Todas as carreiras |
+| 2 — Matemática do zero | Frações, porcentagem, regra de três | Todas as carreiras |
+| 3 a 11 e 19 | Básicas, Direito (Const., Adm., Penal, Proc. Penal, Leis Especiais) e **Direitos Humanos** | **Núcleo Comum Policial** |
+| 12 a 16 | Legislação Estadual CE, Criminologia, Medicina Legal, Contabilidade e Estatística | Específicas **PCCE** (Mód. 12 também serve a PPCE/PMCE) |
+| 20 | **Lei de Execução Penal (LEP — Lei 7.210/84)** | **Polícia Penal CE (PPCE)** |
+| 21 | **Direito e Legislação Militar CE** (CPM, CPPM, Estatuto e Código Disciplinar) | **PMCE / CBMCE** |
+| 22 | **Estatuto Geral das Guardas (Lei 13.022/14) e CTB** | **Guardas Municipais (CE)** |
+| 17 e 18 | Redação e reta final (simulados, TAF, demais fases) | Todas as carreiras |
+
+Use o seletor **TRILHA** no Painel Geral ou no Edital Verticalizado para focar no **Núcleo Comum** ou alternar entre **Todas**, **PCCE**, **Polícia Penal**, **PMCE** e **Guarda Municipal** conforme os editais forem abrindo.
 
 ## O formato de cada aula
 
@@ -39,7 +45,7 @@ Toda aula segue o mesmo roteiro, para você saber onde está:
 - Clique numa aula na trilha para abri-la.
 - Ao terminar, clique em **"Marcar como concluída"**. O progresso fica salvo no seu navegador.
 - Use o campo **"Minhas anotações"** no fim de cada aula para escrever suas dúvidas e o seu resumo.
-- São **19 módulos e 272 aulas**, do zero até a reta final.
+- São **23 módulos e 295 aulas**, do zero absoluto até as específicas de cada carreira policial.
 
 ## A regra mais importante
 
