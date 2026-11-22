@@ -38,12 +38,17 @@ describe('StudyContext', () => {
     expect(result.current.revisoes['01-01']).toEqual({});
   });
 
-  it('alterna a autoavaliação da questão', () => {
+  it('alterna a autoavaliação da questão e limpa a etiqueta de erro ao acertar', () => {
     const { result } = renderStudy();
-    act(() => result.current.evaluateQuestion('01-01', 2, 'miss'));
+    act(() => {
+      result.current.evaluateQuestion('01-01', 2, 'miss');
+      result.current.setQuestionError('01-01', 2, 'E2');
+    });
     expect(result.current.questoes).toEqual({ '01-01#2': 'miss' });
-    act(() => result.current.evaluateQuestion('01-01', 2, 'miss'));
-    expect(result.current.questoes).toEqual({});
+    expect(result.current.erros).toEqual({ '01-01#2': 'E2' });
+    act(() => result.current.evaluateQuestion('01-01', 2, 'hit'));
+    expect(result.current.questoes).toEqual({ '01-01#2': 'hit' });
+    expect(result.current.erros).toEqual({});
   });
 
   it('salva nota com a mesma chave do site antigo e lista no caderno', () => {
@@ -67,10 +72,22 @@ describe('StudyContext', () => {
     act(() => {
       first.result.current.toggleCompleted('01-01');
       first.result.current.toggleFavorite('01-02');
+      first.result.current.setQuestionError('01-01', 1, 'E3');
+      first.result.current.saveSimuladoAttempt({
+        id: 'sim-1',
+        date: todayIso(),
+        career: 'todas',
+        total: 10,
+        hits: 8,
+        pct: 80,
+        elapsedSeconds: 120,
+      });
       first.result.current.setNote('01-01', 'nota');
     });
     const backup = first.result.current.buildBackup();
-    expect(backup.version).toBe(2);
+    expect(backup.version).toBe(3);
+    expect(backup.erros).toEqual({ '01-01#1': 'E3' });
+    expect(backup.simulados).toHaveLength(1);
     expect(backup.notas).toEqual({ '01-01': 'nota' });
     first.unmount();
     localStorage.clear();
@@ -79,6 +96,8 @@ describe('StudyContext', () => {
     act(() => second.result.current.restoreBackup(JSON.parse(JSON.stringify(backup))));
     expect(second.result.current.feitas['01-01']).toBe(todayIso());
     expect(second.result.current.favoritos).toEqual({ '01-02': true });
+    expect(second.result.current.erros).toEqual({ '01-01#1': 'E3' });
+    expect(second.result.current.simulados).toHaveLength(1);
     expect(second.result.current.notas['01-01']).toBe('nota');
   });
 

@@ -8,6 +8,6 @@ export const REVISION_CYCLES: { key: RevisionCycleKey; days: number; label: stri
 
 export const REVISION_CHIPS: { key: RevisionCycleKey; label: string }[] = [
   { key: 'r1', label: 'R1·24H' },
-  { key: 'r7', label: 'R2·7D' },
-  { key: 'r30', label: 'R3·30D' },
+  { key: 'r7', label: 'R7·7D' },
+  { key: 'r30', label: 'R30·30D' },
 ];

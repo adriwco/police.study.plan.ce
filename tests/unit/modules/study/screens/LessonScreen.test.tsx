@@ -32,15 +32,19 @@ describe('Tela de aula', () => {
     ).toBeInTheDocument();
   });
 
-  it('registra a autoavaliação da questão e atualiza o placar', async () => {
+  it('registra a autoavaliação da questão, classifica erro E2 e atualiza o placar', async () => {
     const user = userEvent.setup();
     await openLesson('01-01');
     const card = document.getElementById('quiz-card-1')!;
     await user.click(within(card).getByRole('button', { name: 'Revisar depois' }));
     expect(card).toHaveClass('status-miss');
     expect(document.querySelector('[data-quiz-banner]')).toHaveTextContent('1 REVISAR');
+    await user.click(within(card).getByRole('button', { name: /E2/ }));
     expect(JSON.parse(localStorage.getItem('pcce.questoes')!)).toEqual({
       '01-01#1': 'miss',
+    });
+    expect(JSON.parse(localStorage.getItem('pcce.erros')!)).toEqual({
+      '01-01#1': 'E2',
     });
   });
 

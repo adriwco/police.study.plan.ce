@@ -5,6 +5,8 @@ export const STORAGE_KEYS = {
   revisions: 'pcce.revisoes',
   favorites: 'pcce.favoritos',
   questions: 'pcce.questoes',
+  errorTags: 'pcce.erros',
+  simulados: 'pcce.simulados',
   lastLesson: 'pcce.ultima',
   pomodoroStats: 'pcce.pomoStats',
   theme: 'pcce.tema',

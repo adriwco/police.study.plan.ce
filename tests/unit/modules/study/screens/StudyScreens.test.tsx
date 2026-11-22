@@ -61,6 +61,19 @@ describe('Telas de estudo', () => {
     ).toBeInTheDocument();
   });
 
+  it('classifica e filtra erros E1–E6 no caderno de erros', async () => {
+    const user = userEvent.setup();
+    localStorage.setItem(
+      'pcce.questoes',
+      JSON.stringify({ '01-01#1': 'miss', '01-02#1': 'miss' }),
+    );
+    localStorage.setItem('pcce.erros', JSON.stringify({ '01-01#1': 'E3' }));
+    openRoute('#/revisoes');
+    expect(screen.getByText(/Padrão dominante: E3/)).toBeInTheDocument();
+    await user.click(screen.getByRole('button', { name: 'E3 (1)' }));
+    expect(document.querySelectorAll('.error-item-card')).toHaveLength(1);
+  });
+
   it('busca no caderno de anotações', async () => {
     const user = userEvent.setup();
     localStorage.setItem('pcce.nota.01-01', JSON.stringify('princípio da legalidade'));

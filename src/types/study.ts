@@ -59,11 +59,37 @@ export type RevisionCycleKey = 'r1' | 'r7' | 'r30';
 
 export type QuestionResult = 'hit' | 'miss';
 
+export type ErrorCode = 'E1' | 'E2' | 'E3' | 'E4' | 'E5' | 'E6';
+
+export type SimuladoFormat = 'mc' | 'ce';
+
+export interface SimuladoQuestion {
+  id: string;
+  moduloId: string;
+  banca: string;
+  formato: SimuladoFormat;
+  enunciado: string;
+  alternativas: string[];
+  correta: number;
+  comentario: string;
+}
+
+export interface SimuladoAttempt {
+  id: string;
+  date: string;
+  career: CareerId;
+  total: number;
+  hits: number;
+  pct: number;
+  elapsedSeconds: number;
+}
+
 export type CompletedMap = Record<string, string>;
 export type StudyDaysMap = Record<string, boolean>;
 export type RevisionMap = Record<string, Partial<Record<RevisionCycleKey, string>>>;
 export type FavoriteMap = Record<string, boolean>;
 export type QuestionMap = Record<string, QuestionResult>;
+export type ErrorTagMap = Record<string, ErrorCode>;
 export type NoteMap = Record<string, string>;
 export type OpenModulesMap = Record<string, boolean>;
 
@@ -73,6 +99,7 @@ export interface RevisionEntry {
   cycleLabel: string;
   targetDate: string;
   completedDate: string;
+  reinforced?: boolean;
 }
 
 export interface StreakDay {
@@ -95,6 +122,8 @@ export interface BackupPayload {
   revisoes: RevisionMap;
   favoritos: FavoriteMap;
   questoes: QuestionMap;
+  erros?: ErrorTagMap;
+  simulados?: SimuladoAttempt[];
   notas: NoteMap;
 }
 

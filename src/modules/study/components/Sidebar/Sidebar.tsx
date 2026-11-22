@@ -22,8 +22,14 @@ const Sidebar = () => {
   const [query, setQuery] = useState('');
   const [chip, setChip] = useState<SidebarChip>('all');
   const { menuOpen, career, setCareer } = usePreferences();
-  const { feitas, revisoes, notesList, setAllModulesOpen } = useStudy();
-  const dueCount = getSpacedRevisions(catalog.lista, feitas, revisoes).due.length;
+  const { feitas, revisoes, questoes, notesList, setAllModulesOpen } = useStudy();
+  const dueCount = getSpacedRevisions(
+    catalog.lista,
+    feitas,
+    revisoes,
+    undefined,
+    questoes,
+  ).due.length;
   const activeCareer = CAREER_MAP[career];
 
   const counters = {

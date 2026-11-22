@@ -1,5 +1,6 @@
 import React, { createContext, useCallback, useContext, useMemo, useState } from 'react';
 
+import { isErrorCode } from '@/constants/errorCodes';
 import { noteStorageKey, STORAGE_KEYS } from '@/constants/storageKeys';
 import { useToast } from '@/contexts/ToastContext';
 import { usePersistentState } from '@/hooks/usePersistentState';
@@ -7,6 +8,8 @@ import { catalog } from '@/service/catalogService';
 import {
   BackupPayload,
   CompletedMap,
+  ErrorCode,
+  ErrorTagMap,
   FavoriteMap,
   Lesson,
   NoteMap,
@@ -15,6 +18,7 @@ import {
   QuestionResult,
   RevisionCycleKey,
   RevisionMap,
+  SimuladoAttempt,
   StudyDaysMap,
 } from '@/types/study';
 import { todayIso } from '@/utils/dateUtils';
@@ -33,6 +37,8 @@ interface StudyContextProps {
   revisoes: RevisionMap;
   favoritos: FavoriteMap;
   questoes: QuestionMap;
+  erros: ErrorTagMap;
+  simulados: SimuladoAttempt[];
   notas: NoteMap;
   abertos: OpenModulesMap;
   ultimaAula: string | null;
@@ -41,6 +47,8 @@ interface StudyContextProps {
   toggleRevision: (lessonId: string, cycleKey: RevisionCycleKey) => void;
   toggleFavorite: (lessonId: string) => void;
   evaluateQuestion: (lessonId: string, qNum: number, result: QuestionResult) => void;
+  setQuestionError: (lessonId: string, qNum: number, code: ErrorCode | null) => void;
+  saveSimuladoAttempt: (attempt: SimuladoAttempt) => void;
   setNote: (lessonId: string, text: string) => void;
   toggleModule: (moduleId: string) => void;
   setAllModulesOpen: (open: boolean) => void;
@@ -86,6 +94,11 @@ export const StudyProvider: React.FC<{ children: React.ReactNode }> = ({ childre
   const [questoes, setQuestoes] = usePersistentState<QuestionMap>(
     STORAGE_KEYS.questions,
     {},
+  );
+  const [erros, setErros] = usePersistentState<ErrorTagMap>(STORAGE_KEYS.errorTags, {});
+  const [simulados, setSimulados] = usePersistentState<SimuladoAttempt[]>(
+    STORAGE_KEYS.simulados,
+    [],
   );
   const [abertos, setAbertos] = usePersistentState<OpenModulesMap>(
     STORAGE_KEYS.openModules,
@@ -158,9 +171,37 @@ export const StudyProvider: React.FC<{ children: React.ReactNode }> = ({ childre
         if (!isSame) return { ...previous, [key]: result };
         return omitKey(previous, key);
       });
+      if (isSame || result === 'hit') {
+        setErros((previous) => (previous[key] ? omitKey(previous, key) : previous));
+      }
       if (!isSame) recordActivity();
     },
-    [questoes, recordActivity, setQuestoes],
+    [questoes, recordActivity, setErros, setQuestoes],
+  );
+
+  const setQuestionError = useCallback(
+    (lessonId: string, qNum: number, code: ErrorCode | null) => {
+      const key = `${lessonId}#${qNum}`;
+      setErros((previous) => {
+        if (!code || previous[key] === code) return omitKey(previous, key);
+        return { ...previous, [key]: code };
+      });
+      if (code) {
+        setQuestoes((previous) =>
+          previous[key] === 'miss' ? previous : { ...previous, [key]: 'miss' },
+        );
+        recordActivity();
+      }
+    },
+    [recordActivity, setErros, setQuestoes],
+  );
+
+  const saveSimuladoAttempt = useCallback(
+    (attempt: SimuladoAttempt) => {
+      setSimulados((previous) => [attempt, ...previous].slice(0, 30));
+      recordActivity();
+    },
+    [recordActivity, setSimulados],
   );
 
   const setNote = useCallback(
@@ -204,18 +245,20 @@ export const StudyProvider: React.FC<{ children: React.ReactNode }> = ({ childre
 
   const buildBackup = useCallback(
     (): BackupPayload => ({
-      version: 2,
+      version: 3,
       exportedAt: new Date().toISOString(),
       feitas,
       dias,
       revisoes,
       favoritos,
       questoes,
+      erros,
+      simulados,
       notas: Object.fromEntries(
         notesList.map((entry) => [entry.aula.id, notas[entry.aula.id]]),
       ),
     }),
-    [dias, favoritos, feitas, notas, notesList, questoes, revisoes],
+    [dias, erros, favoritos, feitas, notas, notesList, questoes, revisoes, simulados],
   );
 
   const restoreBackup = useCallback(
@@ -225,6 +268,15 @@ export const StudyProvider: React.FC<{ children: React.ReactNode }> = ({ childre
       if (isRecord(data.revisoes)) setRevisoes(data.revisoes as RevisionMap);
       if (isRecord(data.favoritos)) setFavoritos(data.favoritos as FavoriteMap);
       if (isRecord(data.questoes)) setQuestoes(data.questoes as QuestionMap);
+      if (isRecord(data.erros)) {
+        const validErrors = Object.entries(data.erros).filter(
+          (entry): entry is [string, ErrorCode] => isErrorCode(entry[1]),
+        );
+        setErros(Object.fromEntries(validErrors));
+      }
+      if (Array.isArray(data.simulados)) {
+        setSimulados(data.simulados as SimuladoAttempt[]);
+      }
       const restoredDays = isRecord(data.dias) ? (data.dias as StudyDaysMap) : dias;
       const restoredCompleted = isRecord(data.feitas)
         ? (data.feitas as CompletedMap)
@@ -240,7 +292,17 @@ export const StudyProvider: React.FC<{ children: React.ReactNode }> = ({ childre
         setNotas((previous) => ({ ...previous, ...Object.fromEntries(restoredNotes) }));
       }
     },
-    [dias, feitas, setDias, setFavoritos, setFeitas, setQuestoes, setRevisoes],
+    [
+      dias,
+      feitas,
+      setDias,
+      setErros,
+      setFavoritos,
+      setFeitas,
+      setQuestoes,
+      setRevisoes,
+      setSimulados,
+    ],
   );
 
   const value = useMemo(
@@ -250,6 +312,8 @@ export const StudyProvider: React.FC<{ children: React.ReactNode }> = ({ childre
       revisoes,
       favoritos,
       questoes,
+      erros,
+      simulados,
       notas,
       abertos,
       ultimaAula,
@@ -258,6 +322,8 @@ export const StudyProvider: React.FC<{ children: React.ReactNode }> = ({ childre
       toggleRevision,
       toggleFavorite,
       evaluateQuestion,
+      setQuestionError,
+      saveSimuladoAttempt,
       setNote,
       toggleModule,
       setAllModulesOpen,
@@ -272,6 +338,8 @@ export const StudyProvider: React.FC<{ children: React.ReactNode }> = ({ childre
       revisoes,
       favoritos,
       questoes,
+      erros,
+      simulados,
       notas,
       abertos,
       ultimaAula,
@@ -280,6 +348,8 @@ export const StudyProvider: React.FC<{ children: React.ReactNode }> = ({ childre
       toggleRevision,
       toggleFavorite,
       evaluateQuestion,
+      setQuestionError,
+      saveSimuladoAttempt,
       setNote,
       toggleModule,
       setAllModulesOpen,

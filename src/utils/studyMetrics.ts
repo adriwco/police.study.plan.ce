@@ -1,6 +1,9 @@
+import { ERROR_CODES } from '@/constants/errorCodes';
 import { REVISION_CYCLES } from '@/constants/revisionCycles';
 import {
   CompletedMap,
+  ErrorCode,
+  ErrorTagMap,
   Lesson,
   QuestionMap,
   RevisionEntry,
@@ -56,11 +59,26 @@ export const calculateStreak = (
   return { streak, totalDays: Object.keys(dias).length, last28 };
 };
 
+const hasWeakLessonScore = (lessonId: string, questoes?: QuestionMap) => {
+  if (!questoes) return false;
+  const prefix = `${lessonId}#`;
+  let hits = 0;
+  let misses = 0;
+  Object.entries(questoes).forEach(([key, status]) => {
+    if (!key.startsWith(prefix)) return;
+    if (status === 'hit') hits++;
+    else if (status === 'miss') misses++;
+  });
+  const total = hits + misses;
+  return total > 0 && percentOf(hits, total) < 50;
+};
+
 export const getSpacedRevisions = (
   lista: Lesson[],
   feitas: CompletedMap,
   revisoes: RevisionMap,
   today = todayIso(),
+  questoes?: QuestionMap,
 ) => {
   const due: RevisionEntry[] = [];
   const upcoming: RevisionEntry[] = [];
@@ -71,12 +89,21 @@ export const getSpacedRevisions = (
     const record = revisoes[aula.id] ?? {};
     const pendingCycle = REVISION_CYCLES.find((cycle) => !record[cycle.key]);
     if (!pendingCycle) return;
+    const baseDate = completedDate.slice(0, 10);
+    const shouldReinforce =
+      pendingCycle.key !== 'r1' && hasWeakLessonScore(aula.id, questoes);
+    const lastDoneDate =
+      (pendingCycle.key === 'r30' ? record.r7 : record.r1)?.slice(0, 10) ?? baseDate;
+    const targetDate = shouldReinforce
+      ? addDaysIso(lastDoneDate, 3)
+      : addDaysIso(baseDate, pendingCycle.days);
     const entry: RevisionEntry = {
       aula,
       cycleKey: pendingCycle.key,
-      cycleLabel: pendingCycle.label,
-      targetDate: addDaysIso(completedDate.slice(0, 10), pendingCycle.days),
-      completedDate: completedDate.slice(0, 10),
+      cycleLabel: shouldReinforce ? '3d · Reforço' : pendingCycle.label,
+      targetDate,
+      completedDate: baseDate,
+      reinforced: shouldReinforce,
     };
     (entry.targetDate <= today ? due : upcoming).push(entry);
   });
@@ -84,6 +111,34 @@ export const getSpacedRevisions = (
   const byDate = (a: RevisionEntry, b: RevisionEntry) =>
     a.targetDate.localeCompare(b.targetDate);
   return { due: due.sort(byDate), upcoming: upcoming.sort(byDate) };
+};
+
+export const summarizeErrorTags = (
+  missed: { aula: Lesson; qNum: number }[],
+  erros: ErrorTagMap,
+) => {
+  const counts = Object.fromEntries(
+    ERROR_CODES.map((entry) => [entry.code, 0]),
+  ) as Record<ErrorCode, number>;
+  let untagged = 0;
+
+  missed.forEach((item) => {
+    const code = erros[`${item.aula.id}#${item.qNum}`];
+    if (code && code in counts) counts[code]++;
+    else untagged++;
+  });
+
+  const topEntry = ERROR_CODES.reduce<{ code: ErrorCode; count: number } | null>(
+    (best, entry) => {
+      const count = counts[entry.code];
+      if (count === 0) return best;
+      if (!best || count > best.count) return { code: entry.code, count };
+      return best;
+    },
+    null,
+  );
+
+  return { counts, untagged, topCode: topEntry?.code ?? null };
 };
 
 export const getMissedQuestions = (lista: Lesson[], questoes: QuestionMap) =>

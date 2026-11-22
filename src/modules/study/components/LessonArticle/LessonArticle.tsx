@@ -40,7 +40,7 @@ const LessonArticle = ({
 }: LessonArticleProps) => {
   const bodyRef = useRef<HTMLDivElement>(null);
   const [slots, setSlots] = useState<QuizSlots>(EMPTY_SLOTS);
-  const { questoes, evaluateQuestion } = useStudy();
+  const { questoes, erros, evaluateQuestion, setQuestionError } = useStudy();
 
   useLayoutEffect(() => {
     const body = bodyRef.current;
@@ -87,7 +87,9 @@ const LessonArticle = ({
           <QuizEvalBar
             qNum={qNum}
             status={questoes[`${lessonId}#${qNum}`]}
+            errorCode={erros[`${lessonId}#${qNum}`]}
             onEvaluate={(result) => evaluateQuestion(lessonId, qNum, result)}
+            onSelectError={(code) => setQuestionError(lessonId, qNum, code)}
           />,
           element,
           `quiz-${qNum}`,

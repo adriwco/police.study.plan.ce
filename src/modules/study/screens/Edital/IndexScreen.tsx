@@ -55,7 +55,7 @@ const EditalScreen = () => {
       <SectionBar
         className="mt-0"
         kicker={`MATRIZ PROGRAMÁTICA · ${activeCareer.label.toUpperCase()}`}
-        title="Edital Verticalizado e Ciclos de Revisão (R1 · R2 · R3)"
+        title="Edital Verticalizado e Ciclos de Revisão (R1 · R7 · R30)"
       >
         <input
           type="search"

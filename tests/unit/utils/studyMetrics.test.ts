@@ -10,6 +10,7 @@ import {
   overallProgress,
   percentOf,
   quizScore,
+  summarizeErrorTags,
 } from '@/utils/studyMetrics';
 
 const { modulos, lista } = buildCatalog({
@@ -97,5 +98,31 @@ describe('studyMetrics', () => {
       answered: 2,
       pct: 50,
     });
+  });
+
+  it('encurta para reforço de 3 dias quando aproveitamento da aula fica abaixo de 50%', () => {
+    const feitas = { '01-01': '2026-11-10' };
+    const revisoes = { '01-01': { r1: '2026-11-11' } };
+    const questoes = { '01-01#1': 'miss' as const, '01-01#2': 'miss' as const };
+    const { due } = getSpacedRevisions(lista, feitas, revisoes, '2026-11-14', questoes);
+    expect(due).toHaveLength(1);
+    expect(due[0].targetDate).toBe('2026-11-14');
+    expect(due[0].reinforced).toBe(true);
+    expect(due[0].cycleLabel).toBe('3d · Reforço');
+  });
+
+  it('resume etiquetas de erro E1–E6 e identifica padrão dominante', () => {
+    const missed = [
+      { aula: lista[0], qNum: 1 },
+      { aula: lista[0], qNum: 2 },
+      { aula: lista[1], qNum: 1 },
+    ];
+    const summary = summarizeErrorTags(missed, {
+      '01-01#1': 'E2',
+      '01-01#2': 'E2',
+    });
+    expect(summary.counts.E2).toBe(2);
+    expect(summary.untagged).toBe(1);
+    expect(summary.topCode).toBe('E2');
   });
 });
