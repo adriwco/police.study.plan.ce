@@ -47,6 +47,22 @@ Exemplos: **relevância**, **representação fidedigna**, compreensibilidade, te
 
 </details>
 
+**3.** (Estilo banca — Certo ou Errado) Na NBC TSP Estrutura Conceitual, a informação contábil do setor público destina-se exclusivamente ao controle interno dos gestores, não servindo para prestação de contas aos cidadãos.
+
+<details><summary>Ver resposta</summary>
+
+**Errado.** O objetivo central é fornecer informação útil para **prestação de contas e responsabilização (*accountability*)** e tomada de decisão, tendo como usuários primários os **cidadãos** e seus representantes.
+
+</details>
+
+**4.** Quais são as três restrições sobre a informação contábil previstas na NBC TSP Estrutura Conceitual?
+
+<details><summary>Ver resposta</summary>
+
+**Materialidade**, **custo-benefício** e **equilíbrio entre as características qualitativas**.
+
+</details>
+
 ## Fim do Módulo 15 — checagem
 
 - [ ] Sei a equação A = P + PL e calculo o PL.

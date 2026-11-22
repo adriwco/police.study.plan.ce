@@ -59,6 +59,22 @@ O fato **omitido** (a omissão/mentira demonstra falta de idoneidade).
 
 <details><summary>Ver resposta</summary>
 
-Na **AESP** (Academia Estadual de Segurança Pública).
+Na **AESP** (Academia Estadual de Segurança Pública), que também forma outras forças estaduais de segurança do Ceará.
+
+</details>
+
+**3.** (Estilo banca — Certo ou Errado) Segundo entendimento do STF, a simples existência de um inquérito policial ou processo criminal em andamento, sem condenação transitada em julgado, elimina automaticamente o candidato na investigação social em qualquer hipótese.
+
+<details><summary>Ver resposta</summary>
+
+**Errado.** O STF firmou o entendimento (Tema 22) de que, como regra, a mera existência de inquérito ou processo sem trânsito em julgado não viola a presunção de inocência para eliminar automaticamente o candidato — salvo situações excepcionalíssimas previstas em lei e analisadas fundamentadamente.
+
+</details>
+
+**4.** Por que tentar "adivinhar o perfil ideal" na avaliação psicológica costuma prejudicar o candidato?
+
+<details><summary>Ver resposta</summary>
+
+Porque os testes possuem escalas de consistência; respostas artificiais geram **incoerências** entre os instrumentos e aumentam o risco de inaptidão.
 
 </details>

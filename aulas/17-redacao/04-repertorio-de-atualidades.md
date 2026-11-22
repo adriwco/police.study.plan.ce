@@ -52,6 +52,22 @@ O **Anuário Brasileiro de Segurança Pública** (Fórum Brasileiro de Seguranç
 
 </details>
 
+**3.** Qual é a vantagem de manter um caderno de repertório com tema, 2 dados, 1 exemplo e 1 tese por semana?
+
+<details><summary>Ver resposta</summary>
+
+Evita o "branco" na hora da prova: em poucos meses você acumula argumentos validados e estruturados sobre os principais eixos de segurança, tecnologia, sociedade e meio ambiente.
+
+</details>
+
+**4.** Na prova discursiva da CEV/UECE, o que costuma descontar mais pontos: um erro de acentuação (convenção da escrita) ou falta de coerência/estrutura (erro textual)?
+
+<details><summary>Ver resposta</summary>
+
+O **erro textual** (−1,25 por ocorrência), que pesa **5 vezes mais** do que um erro de convenção da escrita (−0,25).
+
+</details>
+
 ## Fim do Módulo 17 — checagem
 
 - [ ] Sei montar a estrutura de 4 parágrafos em 25–30 linhas.

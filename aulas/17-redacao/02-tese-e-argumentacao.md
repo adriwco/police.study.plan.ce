@@ -55,3 +55,19 @@ A **opinião central** defendida no texto, numa frase clara.
 **Tópico frasal, fundamentação, comprovação e fechamento**.
 
 </details>
+
+**3.** Por que a frase "A segurança pública tem vários lados positivos e negativos" é considerada uma tese fraca?
+
+<details><summary>Ver resposta</summary>
+
+Porque fica "em cima do muro" — não assume um posicionamento claro nem anuncia os argumentos que serão defendidos no desenvolvimento.
+
+</details>
+
+**4.** Como conceitos estudados em Criminologia e Direito Constitucional podem ajudar na prova discursiva?
+
+<details><summary>Ver resposta</summary>
+
+Servem como **repertório sociocultural e jurídico legítimo** (ex.: art. 144 da CF, cifra negra, prevenção primária/secundária/terciária, teoria das janelas quebradas e Beccaria) para fundamentar e comprovar os parágrafos de desenvolvimento.
+
+</details>

@@ -59,3 +59,19 @@ Elisa → preta. Davi não é branca e a preta já é da Elisa → Davi → **pr
 Marcar ✗ em todo o resto da linha de Ana e em toda a coluna de Sobral.
 
 </details>
+
+**3.** Em um grupo de três suspeitos (Lucas, Marcos e Neto), exatamente um diz a verdade. Lucas diz: "Marcos mente". Marcos diz: "Neto mente". Neto diz: "Lucas e Marcos mentem". Quem diz a verdade?
+
+<details><summary>Ver resposta</summary>
+
+**Marcos.** Se Marcos diz a verdade, então Neto mente e Lucas mente. Lucas mentir confirma que Marcos diz a verdade; Neto mentir confirma que nem ambos (Lucas e Marcos) mentem — tudo coerente.
+
+</details>
+
+**4.** Três agentes (A, B e C) têm cargos de Delegado, Investigador e Perito. A não é Delegado nem Perito. B não é Perito. Qual é o cargo de C?
+
+<details><summary>Ver resposta</summary>
+
+Se A não é Delegado nem Perito, então A é **Investigador**. Como B não é Perito e Investigador já é de A, B é **Delegado**. Logo, C é **Perito**.
+
+</details>

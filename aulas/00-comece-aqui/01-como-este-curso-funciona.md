@@ -70,3 +70,19 @@ Módulo 0 (método) → Módulo 1 (alfabetização jurídica) → Módulo 2 (mat
 Quando você consegue explicá-la em voz alta, sem consultar o material, e acerta a maior parte do "Teste-se".
 
 </details>
+
+**3.** (Estilo banca — Certo ou Errado) Quem pretende prestar Polícia Penal CE, PMCE e Guarda Municipal precisa recomeçar os estudos do zero a cada edital diferente.
+
+<details><summary>Ver resposta</summary>
+
+**Errado.** Os módulos `00` a `11` e `17` a `19` formam o **Núcleo Comum Policial** (~75% a 85% dos editais). Ao trocar de concurso, basta ativar a trilha correspondente e estudar apenas os módulos específicos daquela força.
+
+</details>
+
+**4.** Onde o progresso, as revisões e as anotações da plataforma ficam salvos, e como preservá-los ao trocar de computador?
+
+<details><summary>Ver resposta</summary>
+
+Ficam salvos localmente no navegador (`localStorage`). Para preservar ou migrar para outro computador, use o botão **Backup JSON** no Painel Geral.
+
+</details>

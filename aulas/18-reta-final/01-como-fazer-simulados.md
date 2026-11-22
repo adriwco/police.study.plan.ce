@@ -62,6 +62,22 @@ Até **4 horas**, deixando cerca de 2 horas para a redação e o gabarito.
 
 <details><summary>Ver resposta</summary>
 
-**Não**; não há desconto por erro.
+**Depende da banca!** Em provas de múltipla escolha sem fator de correção (como **CEV/UECE, FGV e IDECAN**), **nunca** deixe em branco. Já em provas **Certo/Errado do Cebraspe** em que uma errada anula uma certa, deixar em branco o que você não tem base faz parte da estratégia.
+
+</details>
+
+**3.** Por que a etapa de correção do simulado é mais importante do que fazer a prova em si?
+
+<details><summary>Ver resposta</summary>
+
+Porque é na correção (classificando cada erro e cada chute certo de **E1 a E6**) que você identifica padrões de falha e transforma lacunas em pontos para o próximo simulado.
+
+</details>
+
+**4.** Qual é o objetivo da estratégia de "duas passadas" durante um simulado cronometrado?
+
+<details><summary>Ver resposta</summary>
+
+Garantir primeiro todos os pontos das questões que você domina sem desperdiçar tempo preso em questões difíceis, deixando o tempo restante focado nas questões marcadas na segunda passada.
 
 </details>

@@ -53,6 +53,22 @@ Porque expõe rotina e local, facilitando crimes como furto, sequestro ou perseg
 
 </details>
 
+**3.** (Estilo banca — Certo ou Errado) O termo OSINT refere-se exclusivamente à invasão de perfis privados em redes sociais sem autorização judicial.
+
+<details><summary>Ver resposta</summary>
+
+**Errado.** **OSINT** (*Open Source Intelligence*) é a coleta e análise de informações disponíveis em **fontes abertas/públicas**, sempre dentro dos limites legais.
+
+</details>
+
+**4.** O que caracteriza uma "bolha" (câmara de eco) nas redes sociais e qual elemento da plataforma costuma reforçá-la?
+
+<details><summary>Ver resposta</summary>
+
+É a exposição predominante a conteúdos que apenas confirmam opiniões prévias do usuário, reforçada pelo **algoritmo** de recomendação baseado em engajamento.
+
+</details>
+
 ## Fim do Módulo 5 — checagem
 
 - [ ] Sei a diferença entre RAM, ROM e armazenamento.
