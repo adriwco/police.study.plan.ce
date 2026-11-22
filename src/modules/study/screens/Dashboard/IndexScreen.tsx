@@ -49,7 +49,7 @@ const DashboardScreen = () => {
   useDocumentTitle(`${activeCareer.label} · Plano de Estudos — Segurança Pública CE`);
   useScrollScene(sceneRef, buildDashboardScene, `${career}:${blockFilter}`);
   const playIntro = useDashboardIntro();
-  const { feitas, dias, revisoes, ultimaAula, toggleRevision } = useStudy();
+  const { feitas, dias, revisoes, questoes, ultimaAula, toggleRevision } = useStudy();
   const { open } = useOverlay();
   const pomodoro = usePomodoro();
 
@@ -65,7 +65,7 @@ const DashboardScreen = () => {
     (ultimaAula && lista.find((aula) => aula.id === ultimaAula && !feitas[aula.id])) ||
     nextUnfinished;
   const { streak, totalDays, last28 } = calculateStreak(dias);
-  const { due } = getSpacedRevisions(lista, feitas, revisoes);
+  const { due } = getSpacedRevisions(lista, feitas, revisoes, undefined, questoes);
 
   const blockMetrics = BLOCK_METRICS.map((block) => {
     const lessons = lista.filter(
@@ -126,6 +126,9 @@ const DashboardScreen = () => {
               ) : null}
               <Link className="btn" to={ROUTES.edital}>
                 Edital verticalizado
+              </Link>
+              <Link className="btn" to={ROUTES.simulado}>
+                Simulado
               </Link>
             </div>
           </div>

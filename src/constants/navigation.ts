@@ -2,6 +2,7 @@ export const ROUTES = {
   dashboard: '/',
   edital: '/edital',
   revisions: '/revisoes',
+  simulado: '/simulado',
   notebook: '/caderno',
   guide: '/guia',
   lesson: (lessonId: string) => `/aula/${lessonId}`,
@@ -12,12 +13,13 @@ export const SIDEBAR_SECTIONS = [
   { index: '02', label: 'Edital Verticalizado', to: ROUTES.edital, counter: null },
   {
     index: '03',
-    label: 'Revisões (24h·7d·30d)',
+    label: 'Revisões (R1·R7·R30)',
     to: ROUTES.revisions,
     counter: 'revisions',
   },
-  { index: '04', label: 'Caderno de Notas', to: ROUTES.notebook, counter: 'notes' },
-  { index: '05', label: 'Guia de Estudos', to: ROUTES.guide, counter: null },
+  { index: '04', label: 'Simulado (Bancas)', to: ROUTES.simulado, counter: null },
+  { index: '05', label: 'Caderno de Notas', to: ROUTES.notebook, counter: 'notes' },
+  { index: '06', label: 'Guia de Estudos', to: ROUTES.guide, counter: null },
 ] as const;
 
 export const FONT_SCALE_LABELS = {

@@ -8,6 +8,7 @@ import GuideScreen from '@/modules/study/screens/Guide/IndexScreen';
 import LessonScreen from '@/modules/study/screens/Lesson/IndexScreen';
 import NotebookScreen from '@/modules/study/screens/Notebook/IndexScreen';
 import RevisionsScreen from '@/modules/study/screens/Revisions/IndexScreen';
+import SimuladoScreen from '@/modules/study/screens/Simulado/IndexScreen';
 
 const App = () => (
   <Routes>
@@ -15,6 +16,7 @@ const App = () => (
       <Route index element={<DashboardScreen />} />
       <Route path={ROUTES.edital} element={<EditalScreen />} />
       <Route path={ROUTES.revisions} element={<RevisionsScreen />} />
+      <Route path={ROUTES.simulado} element={<SimuladoScreen />} />
       <Route path={ROUTES.notebook} element={<NotebookScreen />} />
       <Route path={ROUTES.guide} element={<GuideScreen />} />
       <Route path="/aula/:lessonId" element={<LessonScreen />} />

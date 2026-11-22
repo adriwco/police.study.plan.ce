@@ -53,14 +53,20 @@ export const buildCommandItems = ({
     {
       key: 'go-edital',
       title: 'Edital Verticalizado',
-      sub: 'Matriz de disciplinas e revisões R1/R2/R3',
+      sub: 'Matriz de disciplinas e revisões R1/R7/R30',
       path: ROUTES.edital,
     },
     {
       key: 'go-revisions',
       title: 'Agenda de Revisões',
-      sub: 'Ciclos de 24h, 7d, 30d e caderno de erros',
+      sub: 'Ciclos R1/R7/R30 e caderno de erros E1–E6',
       path: ROUTES.revisions,
+    },
+    {
+      key: 'go-simulado',
+      title: 'Simulado (Questões de Banca)',
+      sub: 'Treino cronometrado FGV, Cebraspe, CEV/UECE e IDECAN',
+      path: ROUTES.simulado,
     },
     {
       key: 'go-notebook',
