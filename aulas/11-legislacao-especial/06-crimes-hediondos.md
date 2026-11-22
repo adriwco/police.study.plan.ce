@@ -25,7 +25,7 @@ O Brasil adota o **sistema legal**: só é hediondo o crime **listado na lei** (
 
 **De leis especiais (parágrafo único):** **genocídio**; **posse ou porte de arma de fogo de uso proibido**; **comércio ilegal** e **tráfico internacional** de armas; **organização criminosa** direcionada à prática de crime hediondo ou equiparado.
 
-`[CONFERIR]` Leis recentes (como a Lei 14.811/2024) incluíram novos crimes, sobretudo contra crianças e adolescentes; confira o rol atualizado na lei seca.
+A **Lei 14.811/2024** incluiu no art. 1º da Lei 8.072/90: **inciso X** (induzimento, instigação ou auxílio a suicídio ou automutilação via internet, rede social ou transmissão em tempo real — art. 122, § 4º); **inciso XI** (sequestro e cárcere privado contra menor de 18 anos — art. 148, § 1º, IV); e **inciso XII** (tráfico de pessoas contra criança ou adolescente — art. 149-A, § 1º, II). A **Lei 14.994/2024** também consolidou o **feminicídio autônomo (art. 121-A)** como hediondo.
 
 **Não são hediondos (pegadinhas):** tráfico **privilegiado**; associação para o tráfico; homicídio **qualificado-privilegiado** (STJ); roubo simples; lesão grave comum.
 

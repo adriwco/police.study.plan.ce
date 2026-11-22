@@ -31,7 +31,7 @@ O STJ fixou que:
 3. O **reconhecimento por fotografia** deve seguir o **mesmo procedimento** e, sozinho, não basta para a condenação; serve como etapa antecedente.
 4. Pode haver condenação com base em **outras provas independentes** do reconhecimento viciado.
 
-O **CNJ** (Resolução 484/2022) também regulamentou o tema `[CONFERIR]`.
+O **CNJ** (Resolução 484/2022) detalhou diretrizes obrigatórias para o reconhecimento pessoal e fotográfico em alinhamento ao art. 226 do CPP e à jurisprudência do STJ, reforçando que o reconhecimento fotográfico isolado não basta para condenação.
 
 ## Por que tantos cuidados?
 

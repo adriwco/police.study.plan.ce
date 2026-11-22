@@ -2,7 +2,7 @@
 
 > **Tempo:** 45 minutos · **Pré-requisito:** "Estatuto da PC: ingresso e posse"
 
-> O policial civil é regido **primeiro** pelo seu Estatuto (Lei 12.124/1993) e, **subsidiariamente**, pelo Estatuto dos Servidores (Lei 9.826/1974). A prova cobra os dois — e adora misturar os prazos. `[CONFERIR a redação vigente]`
+> O policial civil é regido **primeiro** pelo seu Estatuto específico (Lei 12.124/1993) e, **subsidiariamente**, pelo Estatuto dos Servidores Civis do Ceará (Lei 9.826/1974). A prova cobra os dois e costuma misturar seus prazos — lembre que dispositivos incompatíveis com a CF/88 (como transferência ou ascensão) não foram recepcionados.
 
 ## Conceitos (arts. 1º a 5º)
 

@@ -32,7 +32,7 @@ Mesmas hipóteses do homicídio privilegiado: redução de **1/6 a 1/3**.
 
 - **§ 9º:** lesão praticada contra ascendente, descendente, irmão, cônjuge ou companheiro, ou com quem conviva ou tenha convivido, prevalecendo-se das relações domésticas → pena maior.
 - **§ 12:** aumento de **1/3 a 2/3** se a vítima for **agente de segurança pública** (arts. 142 e 144 da CF) no exercício da função, ou seu familiar, em razão dessa condição.
-- **§ 13:** lesão contra a **mulher**, por razões da condição do sexo feminino → pena própria, mais grave (alterada pela Lei 14.994/2024) `[CONFERIR a pena atual na lei seca]`.
+- **§ 13:** lesão praticada contra a **mulher**, por razões da condição do sexo feminino → pena elevada pela **Lei 14.994/2024** para **reclusão, de 2 a 5 anos** (mesmo patamar do § 9º na violência doméstica; ação penal **pública incondicionada**, Súmula 542 do STJ).
 
 ## Ação penal
 

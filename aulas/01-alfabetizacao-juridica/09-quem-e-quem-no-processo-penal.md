@@ -27,7 +27,7 @@ No processo penal, cada papel é de uma pessoa diferente. Isso se chama **sistem
 | **Perito** | Especialista técnico (no Ceará, a PEFOCE — Perícia Forense do Estado do Ceará) | Faz exames: local do crime, corpo de delito, balística, DNA |
 | **Ministério Público (promotor de Justiça)** | Titular da ação penal pública (CF, art. 129, I) | Recebe o inquérito, decide se **denuncia** (acusa) ou pede arquivamento; fiscaliza a polícia (controle externo) |
 | **Juiz** | Membro do Judiciário | Autoriza medidas que restringem direitos (mandado, prisão, interceptação) e **julga** |
-| **Juiz das garantias** | Juiz que atua só na fase de investigação (criado pelo Pacote Anticrime, Lei 13.964/2019; validado pelo STF em 2023) | Controla a legalidade da investigação e protege os direitos do investigado `[CONFERIR implantação no Ceará]` |
+| **Juiz das garantias** | Juiz que atua só na fase de investigação (criado pelo Pacote Anticrime, Lei 13.964/2019; validado pelo STF nas ADIs 6.298+ em 2023) | Controla a legalidade da investigação e protege os direitos do investigado (implantação progressiva nos tribunais estaduais conforme diretrizes do CNJ) |
 | **Defensor (advogado ou defensor público)** | Quem defende o investigado/acusado | Garante a ampla defesa; pode acessar as provas já documentadas (Súmula Vinculante 14) |
 | **Vítima (ofendido)** | Quem sofreu o crime | Pode registrar ocorrência, representar (em certos crimes), ser ouvida |
 | **Testemunha** | Quem sabe algo sobre o fato | Presta depoimento; tem o dever de dizer a verdade |

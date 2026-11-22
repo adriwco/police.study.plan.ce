@@ -19,7 +19,7 @@ Pena: detenção, 1 a 6 meses, ou multa.
 | Mal **injusto** | Ameaçar de algo lícito ("vou te processar") **não** é crime |
 | Mal **grave** | Morte, lesão, dano relevante |
 | Consumação | Quando a vítima **toma conhecimento** (crime **formal**) |
-| Ação penal | Em regra, pública **condicionada à representação** `[CONFERIR alterações da Lei 14.994/2024 quando a vítima é mulher em contexto de gênero]` |
+| Ação penal | Em regra, pública **condicionada à representação** — **exceção (Lei 14.994/2024, art. 147, §§ 1º e 2º):** se cometida contra **mulher por razões da condição do sexo feminino**, a pena é aplicada **em dobro** e a ação penal passa a ser **pública incondicionada** |
 
 ## Perseguição — *stalking* (art. 147-A, Lei 14.132/2021)
 

@@ -15,7 +15,7 @@
 > O aluguel de **março** é pago em **abril**.
 > Competência: despesa em **março** (gera "aluguel a pagar" no passivo de março).
 
-**Setor público:** pela Lei 4.320/1964, a **receita** era registrada pelo regime de **caixa** e a **despesa** pelo de **competência** (regime misto); as normas atuais (NBC TSP) caminham para a competência integral. `[CONFERIR]`
+**Setor público:** sob a ótica **orçamentária** (art. 35 da Lei 4.320/1964), adota-se o **regime misto** — receita pelo regime de **caixa** (arrecadação) e despesa pelo de **competência** (empenho); já sob a ótica **patrimonial** (NBC TSP / MCASP), tanto receitas (variações patrimoniais aumentativas) quanto despesas (diminutivas) seguem integralmente o **regime de competência**.
 
 ## Operações comuns (noção)
 

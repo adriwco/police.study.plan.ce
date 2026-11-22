@@ -2,7 +2,7 @@
 
 > **Tempo:** 50 minutos · **Pré-requisito:** Constitucional — "Segurança pública (art. 144)"
 
-> **Atenção (vale para todo o Módulo 12):** as leis estaduais mudam com frequência. Este módulo foi escrito a partir dos textos compilados disponíveis (Constituição atualizada até a EC 94/2018; Estatuto da PC/CE e Estatuto dos Servidores em versões compiladas). **Antes da prova, confira a redação vigente** na Assembleia Legislativa (al.ce.gov.br) e no edital. `[CONFERIR]`
+> **Atenção (vale para todo o Módulo 12):** leis estaduais sofrem atualizações periódicas. Ao abrir edital novo no Ceará, consulte sempre a versão compilada oficial na Assembleia Legislativa (`belt.al.ce.gov.br`) para confirmar eventuais emendas recentes.
 
 ## Por que isso importa
 

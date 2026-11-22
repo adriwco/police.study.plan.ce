@@ -34,7 +34,7 @@ II – **menosprezo ou discriminação** à condição de mulher.
 - Na **presença física ou virtual** de descendente ou de ascendente da vítima;
 - Em **descumprimento de medida protetiva** de urgência da Lei Maria da Penha.
 
-`[CONFERIR]` A lista completa de aumentos está no § 2º do art. 121-A; leia a lei seca atualizada.
+Também aumentam a pena de 1/3 até a metade, no **art. 121-A, § 2º**, o emprego de veneno, fogo, explosivo, asfixia, tortura, meio insidioso/cruel, traição, emboscada ou recurso que dificulte a defesa da vítima, bem como o uso de arma de fogo de uso restrito ou proibido.
 
 ## Outras mudanças da Lei 14.994/2024 (noção)
 

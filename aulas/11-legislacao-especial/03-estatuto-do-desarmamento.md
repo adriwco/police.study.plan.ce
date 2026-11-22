@@ -41,7 +41,7 @@ Classificação definida por **decreto** do Executivo, segundo calibre e caracte
 | **Arma desmuniciada** | É crime (perigo **abstrato**) — STF e STJ |
 | **Munição isolada**, sem arma | Em regra é crime; o STJ admite **insignificância** para **pequena quantidade** de munição desacompanhada de arma, excepcionalmente |
 | **Arma comprovadamente inapta** (perícia) | Fato **atípico** (não há potencialidade lesiva) |
-| **Posse** com **registro vencido** | O STJ entendeu ser **infração administrativa**, não crime (para posse) `[CONFERIR]` |
+| **Posse** com **registro vencido** | Jurisprudência pacificada do **STJ** (Corte Especial): na **posse** irregular com registro vencido (arma dentro de casa/trabalho), trata-se de **mera irregularidade administrativa**, não crime; já no **porte** (fora de casa) com autorização vencida, configura crime |
 | **Arma e drogas no mesmo contexto** | O porte pode ser absorvido pelo tráfico se a arma servia ao tráfico — causa de aumento do art. 40, IV, da Lei de Drogas |
 | **Disparo** para matar alguém | Absorvido pelo homicídio (o art. 15 é subsidiário) |
 

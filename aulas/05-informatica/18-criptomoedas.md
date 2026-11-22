@@ -37,7 +37,7 @@ As transações **são públicas** na blockchain, mas mostram **endereços**, n�
 - Lavagem de dinheiro.
 - Perda da chave privada = perda definitiva das moedas.
 
-No Brasil, a **Lei 14.478/2022** trata da prestação de serviços de ativos virtuais e incluiu no Código Penal um tipo de fraude envolvendo ativos virtuais `[CONFERIR]`.
+No Brasil, a **Lei 14.478/2022** regulamenta a prestação de serviços de ativos virtuais e incluiu no Código Penal o **art. 171-A** (fraude com utilização de ativos virtuais, valores mobiliários ou ativos financeiros, com pena de reclusão de 4 a 8 anos e multa).
 
 ## Teste-se
 

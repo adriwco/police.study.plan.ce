@@ -2,7 +2,7 @@
 
 > **Tempo:** 50 minutos · **Pré-requisito:** "Constituição do Ceará: segurança pública"
 
-> **Atenção:** a Lei 12.124/1993 foi alterada muitas vezes (1993, 1998, 2001, 2021, 2025…). Os nomes dos cargos mudaram com a Lei Orgânica Nacional (Lei 14.735/2023) — o antigo "Inspetor" é hoje **Oficial Investigador de Polícia**. Estude pelo **texto compilado mais recente** da Alece. `[CONFERIR]`
+> **Nota de atualização:** a Lei 12.124/1993 passou por diversas alterações (incluindo adequações à Lei Orgânica Nacional das Polícias Civis — Lei 14.735/2023, pela qual os cargos de Inspetor e Escrivão foram unificados em **Oficial Investigador de Polícia**). Sempre revise a versão compilada no portal da Alece no pós-edital.
 
 ## Natureza (art. 1º)
 
@@ -43,7 +43,7 @@ Os policiais civis estão sujeitos ao **regime de tempo integral**, inerente ao 
 
 ## Estrutura organizacional (art. 5º, na versão compilada)
 
-Além de outros órgãos criados por decreto: **Conselho Superior de Polícia Civil** (órgão **consultivo**); **Superintendência** (Delegacia-Geral) da Polícia Civil; **Academia de Polícia Civil**; **Departamentos de Polícia** e **Delegacias de Polícia**; e, na redação original, os institutos de Criminalística, de Identificação e Médico-Legal (hoje a perícia no Ceará está na **PEFOCE**, órgão próprio). `[CONFERIR a estrutura atual]`
+Além de outros órgãos previstos em regulamento: **Conselho Superior de Polícia Civil** (órgão **consultivo**); **Delegacia-Geral (Superintendência)** da Polícia Civil; **Departamentos de Polícia** e **Delegacias de Polícia**. Na redação original de 1993 constavam a Academia de Polícia e os institutos periciais — hoje a formação ocorre na **AESP/CE** e a perícia criminal e médico-legal está na **PEFOCE** (órgãos autônomos vinculados à SSPDS).
 
 **Chefe da Polícia Civil (art. 7º):** cargo **privativo de Delegado de Polícia de Carreira**, de **livre escolha e nomeação pelo Governador** (em linha com o art. 183, § 1º, da Constituição do Ceará).
 

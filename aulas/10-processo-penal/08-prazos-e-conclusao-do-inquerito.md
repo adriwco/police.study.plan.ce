@@ -18,7 +18,7 @@
 
 **Prorrogação:**
 - **Solto:** quando o fato for de **difícil elucidação**, a autoridade pode **requerer** ao juiz a devolução dos autos para novas diligências, que serão realizadas no prazo que o juiz marcar (art. 10, § 3º) — na prática, prorrogações sucessivas.
-- **Preso:** em regra, **improrrogável** pelo CPP. O Pacote Anticrime previu (art. 3º-B, § 2º) que o **juiz das garantias** pode prorrogar **uma única vez, por até 15 dias**, com representação do delegado e ouvido o MP `[CONFERIR aplicação conforme a decisão do STF de 2023]`.
+- **Preso:** em regra, **improrrogável** pelo art. 10 do CPP. O Pacote Anticrime incluiu o **art. 3º-B, § 2º**, permitindo ao **juiz das garantias** prorrogar o prazo **uma única vez, por até 15 dias**, mediante representação do delegado e ouvido o MP — regra validada pelo **STF nas ADIs 6.298+ (2023)**, desde que fundamentada.
 
 **Excesso de prazo com o investigado preso** → a prisão pode se tornar **ilegal** e ser **relaxada** (cabe *habeas corpus*).
 

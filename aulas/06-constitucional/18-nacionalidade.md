@@ -60,7 +60,7 @@ Perde a nacionalidade o brasileiro que:
 I – tiver **cancelada a naturalização** por sentença judicial, em virtude de **fraude** no processo de naturalização ou de **atentado contra a ordem constitucional e o Estado Democrático**;
 II – fizer **pedido expresso** de perda perante autoridade brasileira competente, ressalvadas situações que acarretem **apatridia** (ficar sem nenhuma nacionalidade).
 
-`[CONFERIR]` A EC 131/2023 alterou o § 4º; antes, a aquisição de outra nacionalidade podia levar à perda. Hoje, ter dupla nacionalidade, em regra, **não** faz perder a brasileira.
+A **EC 131/2023** alterou o art. 12, § 4º, da CF: hoje, adquirir outra nacionalidade **não** gera perda automática da nacionalidade brasileira; a perda só ocorre por pedido expresso de renúncia do brasileiro (desde que não fique apátrida) ou por cancelamento judicial da naturalização (em caso de fraude ou atentado contra a ordem constitucional e o Estado Democrático).
 
 ## Idioma e símbolos (art. 13)
 

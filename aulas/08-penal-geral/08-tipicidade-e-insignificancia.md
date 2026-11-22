@@ -45,7 +45,7 @@ Lesões **mínimas** ao bem jurídico não justificam a intervenção penal: exc
 
 **Reincidência:** em regra afasta a insignificância, mas o STF admite análise caso a caso.
 
-**Quem aplica?** Segundo a jurisprudência dominante, o reconhecimento da insignificância cabe ao **Judiciário**; o delegado, diante de flagrante, em regra lavra o auto e registra a circunstância `[CONFERIR posição da banca]`.
+**Quem aplica?** Segundo a jurisprudência dominante do STF e do STJ, o reconhecimento definitivo da insignificância cabe ao **Poder Judiciário**; diante de flagrante, a autoridade policial em regra lavra o procedimento e registra as circunstâncias para análise judicial (embora parte da doutrina admita a análise pelo delegado em casos manifestos).
 
 ## Teste-se
 

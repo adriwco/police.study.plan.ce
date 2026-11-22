@@ -27,7 +27,7 @@ III – para apurar as **aptidões no estágio probatório**, para fins de exone
 
 ## Processo administrativo disciplinar
 
-Os arts. 125 a 135 do Estatuto (que regulavam o PAD) foram **revogados** pela Lei 13.441/2004. Hoje, a apuração disciplinar dos policiais civis é conduzida no âmbito da **Controladoria Geral de Disciplina (CGD)**, criada pela **Lei Complementar 98/2011** (CE, art. 180-A). `[CONFERIR o procedimento atual]`
+Os arts. 125 a 135 do Estatuto (que regulavam o PAD) foram **revogados** pela Lei 13.441/2004. Hoje, a apuração disciplinar dos policiais civis (sindicância, PAD regular e afastamento preventivo) é conduzida pela **Controladoria Geral de Disciplina (CGD)**, nos termos da **Lei Complementar nº 98/2011** e do **art. 180-A da Constituição do Ceará**.
 
 ## Revisão do processo disciplinar (arts. 136 a 144)
 

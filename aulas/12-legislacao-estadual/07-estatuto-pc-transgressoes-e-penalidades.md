@@ -92,7 +92,7 @@ IV – **Exigir, solicitar ou receber vantagens indevidas** ou aceitar promessa,
 | Suspensão até 90 dias | Secretário, Subsecretário e Delegado-Geral |
 | Repreensão aos subordinados | Diretores e Delegados |
 
-> Desde a EC 70/2011 e a **Lei Complementar 98/2011**, a apuração e a aplicação de sanções aos policiais civis passaram, em grande parte, à **Controladoria Geral de Disciplina (CGD)**. Confira as competências atuais. `[CONFERIR]`
+> Desde a **EC Estadual nº 70/2011** e a **Lei Complementar nº 98/2011**, a apuração disciplinar e a aplicação de sanções aos policiais civis passaram à competência da **Controladoria Geral de Disciplina (CGD)** — órgão autônomo que abrange também PMCE, CBMCE, PEFOCE e Polícia Penal.
 
 ## Extinção da punibilidade e prescrição (art. 112)
 

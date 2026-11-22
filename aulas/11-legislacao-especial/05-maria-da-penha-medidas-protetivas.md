@@ -31,7 +31,7 @@ Encaminhamento a programa de proteção; **recondução** ao lar após o afastam
 
 ## Descumprimento de medida protetiva (art. 24-A)
 
-> Descumprir decisão judicial que defere medidas protetivas de urgência previstas nesta Lei: pena alterada pela **Lei 14.994/2024** para **reclusão, de 2 a 5 anos**, e multa `[CONFERIR na lei seca]`.
+> Descumprir decisão judicial que defere medidas protetivas de urgência previstas nesta Lei (art. 24-A): pena elevada pela **Lei 14.994/2024** para **reclusão, de 2 a 5 anos, e multa** (ação penal pública incondicionada; o delegado não pode arbitrar fiança, pois a pena máxima ultrapassa 4 anos).
 
 | Ponto | Regra |
 |---|---|

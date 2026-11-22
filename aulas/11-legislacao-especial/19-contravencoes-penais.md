@@ -21,7 +21,7 @@
 
 | Artigo | Contravenção |
 |---|---|
-| **19** | **Porte de arma** — hoje aplicado às **armas brancas** e de arremesso, fora de casa, sem licença (as armas de fogo estão no Estatuto do Desarmamento) `[CONFERIR posição atual do STF]` |
+| **19** | **Porte de arma** — aplicado hoje às **armas brancas** e de arremesso fora de casa (STF, **ARE 901.623 / Tema 857**: o art. 19 permanece válido para arma branca, avaliando-se a potencialidade lesiva, as circunstâncias do caso concreto e o elemento subjetivo do agente) |
 | **21** | **Vias de fato** — agressão sem lesão (empurrão, tapa sem marca) |
 | **42** | **Perturbação do trabalho ou do sossego alheios** — gritaria, algazarra, som alto, abuso de instrumentos sonoros |
 | **50** | **Jogo de azar** em lugar público ou acessível ao público |

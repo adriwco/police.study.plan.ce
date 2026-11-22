@@ -20,7 +20,7 @@ Também contam como efetivo exercício: férias; júri e serviços obrigatórios
 ## Estabilidade e disponibilidade (arts. 58 e 59)
 
 - **Estabilidade:** direito de **não ser exonerado ou demitido** senão em virtude de **sentença judicial** ou de **processo administrativo** com ampla defesa. É **incompatível** com cargo em comissão.
-- **Prazo:** o texto antigo do art. 58 fala em 2 anos, mas a **Constituição Federal** (EC 19/1998) e o próprio art. 17 do Estatuto exigem **3 anos** de efetivo exercício + avaliação especial de desempenho. **Na prova, use 3 anos.** `[CONFERIR]`
+- **Prazo:** embora o texto histórico do art. 58 mencionasse 2 anos, a **Constituição Federal** (art. 41, com a EC 19/1998) e a redação atualizada exigem **3 anos** de efetivo exercício + avaliação especial de desempenho. **Na prova, responda sempre 3 anos.**
 - **Disponibilidade:** afastamento do servidor **estável** pela **extinção** do cargo ou declaração de sua **desnecessidade**, com remuneração **proporcional** ao tempo de serviço.
 
 ## Férias (art. 60)

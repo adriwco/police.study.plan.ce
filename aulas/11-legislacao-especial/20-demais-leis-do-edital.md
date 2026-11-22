@@ -47,7 +47,7 @@ Três grupos previstos no edital:
 2. **Crimes contra a incerteza do resultado esportivo** (ex.: **manipulação de resultados** — solicitar ou aceitar vantagem para alterar o resultado de competição; promover fraude para alterar o resultado);
 3. **Crimes contra a paz no esporte** (ex.: **promover tumulto**, praticar ou incitar violência ou invadir local restrito em eventos esportivos, inclusive nas imediações; torcidas organizadas que promovem violência).
 
-`[CONFERIR]` A Lei Geral do Esporte substituiu o antigo Estatuto do Torcedor; leia os artigos dos crimes na lei seca.
+A **Lei Geral do Esporte (Lei 14.597/2023)** substituiu integralmente o antigo Estatuto do Torcedor, tipificando crimes contra a paz no esporte (promover tumulto, praticar ou incitar violência em eventos esportivos, manipulação de resultados esportivos e venda irregular de ingressos — arts. 198 a 201).
 
 ## Teste-se
 

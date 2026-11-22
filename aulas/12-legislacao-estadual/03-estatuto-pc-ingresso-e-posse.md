@@ -11,7 +11,7 @@
 | O concurso, pelo Estatuto, tem **cinco fases eliminatórias e sucessivas**: 1ª prova escrita; 2ª avaliação psicológica; 3ª prova oral; 4ª exame de capacidade física; 5ª **curso de formação** e treinamento profissional | 11 |
 | Cargos de nível superior: também **avaliação de títulos** | 12 |
 
-> **Observação:** o edital de 2025 organizou as fases de forma diferente (prova objetiva e discursiva, TAF, avaliação psicológica, investigação social e curso de formação na AESP). **Na prova, vale o que o edital e a lei vigente disserem.** `[CONFERIR]`
+> **Observação prática:** nos editais recentes (como o de 2025), as fases foram organizadas em prova objetiva e discursiva, TAF, avaliação psicológica, investigação social e curso de formação na **AESP/CE**. Na prova, distinga o texto histórico do Estatuto das regras operacionais do edital vigente.
 
 **Requisitos para inscrição (art. 14):** ser **brasileiro**; ter **no mínimo 18 anos** completos na data do encerramento das inscrições; **não registrar antecedentes criminais**; estar no **gozo dos direitos políticos**; estar **quite com o serviço militar**; prova de **conduta ilibada** na vida pública e privada.
 

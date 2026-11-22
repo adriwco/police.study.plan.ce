@@ -34,7 +34,7 @@ Não há um número fixo na lei. Balança de precisão, embalagens individuais, 
 
 **Usuário → termo circunstanciado (TCO), sem prisão em flagrante.** A droga é **apreendida**.
 
-## Decisão do STF sobre a maconha (2024) `[CONFERIR desdobramentos]`
+## Decisão do STF sobre a maconha (RE 635.659 — Tema 506)
 
 No **RE 635.659 (Tema 506)**, o STF decidiu que:
 - O porte de **maconha** para **consumo pessoal** **não é crime**: é **ilícito administrativo** (continua proibido, com as medidas do art. 28 aplicadas em procedimento não penal).

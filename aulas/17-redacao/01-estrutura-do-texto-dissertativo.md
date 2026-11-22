@@ -40,7 +40,7 @@ A discursiva vale **30 pontos** e exige **mínimo de 15** para não ser eliminad
 
 ## Regras práticas
 
-- **Título:** só se o edital pedir (em regra, não é obrigatório; se fizer, não conta como linha de texto `[CONFERIR no edital]`).
+- **Título:** só coloque se o comando da prova exigir expressamente; quando dispensado pelo edital (regra geral na CEV/UECE e em diversas bancas policiais), dispense o título e use as linhas para o desenvolvimento.
 - **Não copie** os textos de apoio (o edital proíbe transcrição).
 - **Linguagem formal**, 3ª pessoa, sem gírias, sem "eu acho".
 - **Letra legível**; **margens** respeitadas; **não pule linhas** entre parágrafos (use recuo).

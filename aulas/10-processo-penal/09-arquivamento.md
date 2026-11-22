@@ -14,7 +14,7 @@
 
 O Pacote Anticrime reescreveu o art. 28: o **MP ordena o arquivamento**, **comunica** a vítima, o investigado e a autoridade policial, e encaminha os autos à **instância de revisão ministerial** para homologação. A **vítima** pode, em 30 dias, pedir a revisão do arquivamento.
 
-O **STF** (ADIs 6.298 e outras, 2023) deu interpretação conforme: o MP, ao arquivar, **submete sua manifestação ao juiz competente**, que pode, se verificar ilegalidade ou teratologia, submeter a questão à revisão do próprio MP. `[CONFERIR a redação vigente e a jurisprudência atual]`
+O **STF** (ADIs 6.298, 6.299, 6.300 e 6.305, julgadas em 2023) conferiu interpretação conforme ao art. 28 do CPP: o MP promove o arquivamento e **submete sua manifestação ao juiz competente**, que pode encaminhar os autos à instância de revisão do próprio MP caso identifique **patente ilegalidade ou teratologia**.
 
 **Para a prova, guarde:** arquivamento é ato do **MP**, com **controle** (instância revisora do MP + comunicação ao juiz); o **delegado nunca** arquiva.
 
