@@ -2,6 +2,7 @@ import { useState } from 'react';
 
 import { NavLink } from 'react-router-dom';
 
+import { CAREER_MAP } from '@/constants/careers';
 import { ROUTES, SIDEBAR_SECTIONS } from '@/constants/navigation';
 import { usePreferences } from '@/contexts/PreferencesContext';
 import { useStudy } from '@/contexts/StudyContext';
@@ -20,9 +21,10 @@ const STATE_CHIPS: { id: SidebarChip; label: string }[] = [
 const Sidebar = () => {
   const [query, setQuery] = useState('');
   const [chip, setChip] = useState<SidebarChip>('all');
-  const { menuOpen } = usePreferences();
+  const { menuOpen, career, setCareer } = usePreferences();
   const { feitas, revisoes, notesList, setAllModulesOpen } = useStudy();
   const dueCount = getSpacedRevisions(catalog.lista, feitas, revisoes).due.length;
+  const activeCareer = CAREER_MAP[career];
 
   const counters = {
     revisions: { value: dueCount, warn: dueCount > 0 },
@@ -61,6 +63,19 @@ const Sidebar = () => {
           );
         })}
       </nav>
+
+      {career !== 'todas' ? (
+        <div className="sidebar-career-strip">
+          <span>TRILHA · {activeCareer.shortLabel.toUpperCase()}</span>
+          <button
+            type="button"
+            className="sidebar-career-reset"
+            onClick={() => setCareer('todas')}
+          >
+            Ver todas
+          </button>
+        </div>
+      ) : null}
 
       <div
         className="sidebar-filter-box"

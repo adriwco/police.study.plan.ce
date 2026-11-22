@@ -2,10 +2,25 @@ export type BlockId = 'base' | 'basicas' | 'juridico' | 'especificas' | 'final';
 
 export type BlockFilter = BlockId | 'all';
 
+export type CareerId = 'todas' | 'nucleo' | 'pcce' | 'ppce' | 'pmce' | 'gm';
+
+export interface CareerConfig {
+  id: CareerId;
+  shortLabel: string;
+  label: string;
+  subtitle: string;
+  eyebrow: string;
+  description: string;
+  moduleIds: string[];
+  weightOverrides?: Record<string, string>;
+}
+
 export interface ModuleMeta {
   block: BlockId;
   blockLabel: string;
   weight: string;
+  core?: boolean;
+  careerTags?: string[];
 }
 
 export interface RawLesson {

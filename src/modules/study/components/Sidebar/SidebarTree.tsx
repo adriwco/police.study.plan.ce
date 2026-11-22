@@ -3,12 +3,13 @@ import { useEffect, useRef } from 'react';
 import { Link, useLocation } from 'react-router-dom';
 
 import { ROUTES } from '@/constants/navigation';
+import { usePreferences } from '@/contexts/PreferencesContext';
 import { useStudy } from '@/contexts/StudyContext';
 import {
   filterModuleLessons,
   SidebarChip,
 } from '@/modules/study/components/Sidebar/sidebarFilter';
-import { catalog } from '@/service/catalogService';
+import { filterCatalogByCareer } from '@/service/catalogService';
 import { moduleProgress } from '@/utils/studyMetrics';
 
 interface SidebarTreeProps {
@@ -21,9 +22,11 @@ const LESSON_PATH = /^\/aula\/(.+)$/;
 const SidebarTree = ({ query, chip }: SidebarTreeProps) => {
   const treeRef = useRef<HTMLElement>(null);
   const { pathname } = useLocation();
+  const { career } = usePreferences();
   const { feitas, favoritos, notas, abertos, toggleModule } = useStudy();
   const activeLessonId = pathname.match(LESSON_PATH)?.[1];
   const isFiltering = query.trim().length > 0 || chip !== 'all';
+  const activeCatalog = filterCatalogByCareer(career);
 
   useEffect(() => {
     treeRef.current
@@ -31,7 +34,7 @@ const SidebarTree = ({ query, chip }: SidebarTreeProps) => {
       ?.scrollIntoView?.({ block: 'nearest' });
   }, [activeLessonId]);
 
-  const groups = catalog.modulos
+  const groups = activeCatalog.modulos
     .map((modulo) => ({
       modulo,
       lessons: filterModuleLessons(modulo, { query, chip, feitas, favoritos }),

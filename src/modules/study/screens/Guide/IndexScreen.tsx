@@ -8,7 +8,9 @@ import LessonSkeleton from '@/modules/study/components/LessonSkeleton/LessonSkel
 import LessonToc from '@/modules/study/components/LessonToc/LessonToc';
 
 const GuideScreen = () => {
-  useDocumentTitle('Guia Diretor PCCE · Estratégia, Ciclos e Edital');
+  useDocumentTitle(
+    'Guia de Estudos · Segurança Pública CE (Estratégia, Ciclos e Editais)',
+  );
   const guideDocument = useLessonDocument(GUIDE_FILE);
 
   if (!guideDocument) return <LessonSkeleton />;
@@ -20,7 +22,7 @@ const GuideScreen = () => {
           <nav className="breadcrumbs" aria-label="Trilha de navegação">
             <Link to={ROUTES.dashboard}>Painel</Link>
             <span aria-hidden="true">/</span>
-            <span aria-current="page">Guia Completo PCCE</span>
+            <span aria-current="page">Guia de Estudos</span>
           </nav>
           <Link to={ROUTES.dashboard} className="btn sm">
             ← Painel

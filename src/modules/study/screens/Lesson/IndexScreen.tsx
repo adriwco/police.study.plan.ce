@@ -3,6 +3,7 @@ import { useEffect, useRef } from 'react';
 import { Link, Navigate, useParams } from 'react-router-dom';
 
 import { ROUTES } from '@/constants/navigation';
+import { usePreferences } from '@/contexts/PreferencesContext';
 import { useStudy } from '@/contexts/StudyContext';
 import { useDocumentTitle } from '@/hooks/useDocumentTitle';
 import { useLessonDocument } from '@/hooks/useLessonDocument';
@@ -13,7 +14,13 @@ import LessonPager from '@/modules/study/components/LessonPager/LessonPager';
 import LessonSkeleton from '@/modules/study/components/LessonSkeleton/LessonSkeleton';
 import LessonToc from '@/modules/study/components/LessonToc/LessonToc';
 import { buildLessonScene } from '@/modules/study/scenes/lessonScene';
-import { findLesson, findNeighbourLessons } from '@/service/catalogService';
+import {
+  catalog,
+  filterCatalogByCareer,
+  findLesson,
+  findNeighbourLessons,
+  getModuleWeight,
+} from '@/service/catalogService';
 import { prefetchDocument } from '@/service/markdownService';
 import { Lesson } from '@/types/study';
 import { formatBrDate, padIndex } from '@/utils/dateUtils';
@@ -24,8 +31,13 @@ const LessonView = ({ lesson }: { lesson: Lesson }) => {
   const workspaceRef = useRef<HTMLDivElement>(null);
   const lessonDocument = useLessonDocument(lesson.arquivo);
   useScrollScene(workspaceRef, buildLessonScene, lessonDocument ? lesson.id : 'loading');
+  const { career } = usePreferences();
   const { feitas, favoritos, toggleCompleted, toggleFavorite, visitLesson } = useStudy();
-  const { previous, next } = findNeighbourLessons(lesson.id);
+  const activeList = filterCatalogByCareer(career).lista;
+  const navList = activeList.some((item) => item.id === lesson.id)
+    ? activeList
+    : catalog.lista;
+  const { previous, next } = findNeighbourLessons(lesson.id, navList);
   const isDone = !!feitas[lesson.id];
   const isFavorite = !!favoritos[lesson.id];
 
@@ -91,7 +103,7 @@ const LessonView = ({ lesson }: { lesson: Lesson }) => {
             <span className="meta-pill">
               MÓDULO {modulo.id} · {modulo.titulo}
             </span>
-            <span className="meta-pill">{modulo.meta.weight}</span>
+            <span className="meta-pill">{getModuleWeight(modulo, career)}</span>
             {isDone ? (
               <span className="meta-pill text-ok">
                 CONCLUÍDA EM {formatBrDate(feitas[lesson.id])}

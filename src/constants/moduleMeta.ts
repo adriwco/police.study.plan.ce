@@ -1,62 +1,230 @@
-import { BlockFilter, BlockId, ModuleMeta } from '@/types/study';
+import { BlockFilter, BlockId, ModuleMeta, StudyModule } from '@/types/study';
 
 export const MODULE_META: Record<string, ModuleMeta> = {
-  '00': { block: 'base', blockLabel: 'Base & Método', weight: 'Método obrigatório' },
-  '01': { block: 'base', blockLabel: 'Base & Método', weight: 'Base do Direito' },
-  '02': { block: 'base', blockLabel: 'Base & Método', weight: 'Base Exatas' },
-  '03': { block: 'basicas', blockLabel: 'Básicas · 30q', weight: '10 questões' },
-  '04': { block: 'basicas', blockLabel: 'Básicas · 30q', weight: '10 questões' },
-  '05': { block: 'basicas', blockLabel: 'Básicas · 30q', weight: '10 questões' },
-  '06': { block: 'juridico', blockLabel: 'Jurídico · 50q', weight: '8 questões' },
-  '07': { block: 'juridico', blockLabel: 'Jurídico · 50q', weight: '8 questões' },
-  '08': { block: 'juridico', blockLabel: 'Jurídico · 50q', weight: '8 questões · Penal' },
-  '09': { block: 'juridico', blockLabel: 'Jurídico · 50q', weight: '8 questões · Penal' },
-  '10': { block: 'juridico', blockLabel: 'Jurídico · 50q', weight: '8 questões' },
-  '11': { block: 'juridico', blockLabel: 'Jurídico · 50q', weight: '8 questões' },
+  '00': {
+    block: 'base',
+    blockLabel: 'Base & Método',
+    weight: 'Método obrigatório',
+    core: true,
+    careerTags: ['Núcleo Comum'],
+  },
+  '01': {
+    block: 'base',
+    blockLabel: 'Base & Método',
+    weight: 'Base do Direito',
+    core: true,
+    careerTags: ['Núcleo Comum'],
+  },
+  '02': {
+    block: 'base',
+    blockLabel: 'Base & Método',
+    weight: 'Base Exatas',
+    core: true,
+    careerTags: ['Núcleo Comum'],
+  },
+  '03': {
+    block: 'basicas',
+    blockLabel: 'Básicas',
+    weight: 'Núcleo · Exatas',
+    core: true,
+    careerTags: ['Núcleo Comum'],
+  },
+  '04': {
+    block: 'basicas',
+    blockLabel: 'Básicas',
+    weight: 'Núcleo · Alta incidência',
+    core: true,
+    careerTags: ['Núcleo Comum'],
+  },
+  '05': {
+    block: 'basicas',
+    blockLabel: 'Básicas',
+    weight: 'Núcleo · TI Básica',
+    core: true,
+    careerTags: ['Núcleo Comum'],
+  },
+  '06': {
+    block: 'juridico',
+    blockLabel: 'Jurídico',
+    weight: 'Núcleo · Base Jurídica',
+    core: true,
+    careerTags: ['Núcleo Comum'],
+  },
+  '07': {
+    block: 'juridico',
+    blockLabel: 'Jurídico',
+    weight: 'Núcleo · Adm. Pública',
+    core: true,
+    careerTags: ['Núcleo Comum'],
+  },
+  '08': {
+    block: 'juridico',
+    blockLabel: 'Jurídico',
+    weight: 'Núcleo · Penal Geral',
+    core: true,
+    careerTags: ['Núcleo Comum'],
+  },
+  '09': {
+    block: 'juridico',
+    blockLabel: 'Jurídico',
+    weight: 'Núcleo · Penal Especial',
+    core: true,
+    careerTags: ['Núcleo Comum'],
+  },
+  '10': {
+    block: 'juridico',
+    blockLabel: 'Jurídico',
+    weight: 'Núcleo · Processo Penal',
+    core: true,
+    careerTags: ['Núcleo Comum'],
+  },
+  '11': {
+    block: 'juridico',
+    blockLabel: 'Jurídico',
+    weight: 'Núcleo · Leis Penais',
+    core: true,
+    careerTags: ['Núcleo Comum'],
+  },
   '12': {
     block: 'juridico',
-    blockLabel: 'Jurídico · 50q',
-    weight: '10 questões · Desempate',
+    blockLabel: 'Jurídico',
+    weight: 'CE · PCCE / PPCE / PMCE',
+    core: false,
+    careerTags: ['PCCE', 'PPCE', 'PMCE'],
   },
-  '13': { block: 'especificas', blockLabel: 'Específicas · 20q', weight: '5 questões' },
-  '14': { block: 'especificas', blockLabel: 'Específicas · 20q', weight: '5 questões' },
-  '15': { block: 'especificas', blockLabel: 'Específicas · 20q', weight: '5 questões' },
-  '16': { block: 'especificas', blockLabel: 'Específicas · 20q', weight: '5 questões' },
+  '13': {
+    block: 'especificas',
+    blockLabel: 'Específicas',
+    weight: 'PCCE · 5 questões',
+    core: false,
+    careerTags: ['PCCE'],
+  },
+  '14': {
+    block: 'especificas',
+    blockLabel: 'Específicas',
+    weight: 'PCCE · 5 questões',
+    core: false,
+    careerTags: ['PCCE'],
+  },
+  '15': {
+    block: 'especificas',
+    blockLabel: 'Específicas',
+    weight: 'PCCE / PF · Regime reduzido',
+    core: false,
+    careerTags: ['PCCE'],
+  },
+  '16': {
+    block: 'especificas',
+    blockLabel: 'Específicas',
+    weight: 'PCCE / PF · Regime reduzido',
+    core: false,
+    careerTags: ['PCCE'],
+  },
   '17': {
     block: 'final',
     blockLabel: 'Redação & Reta Final',
-    weight: 'Discursiva · 30 pts',
+    weight: 'Discursiva · Geral',
+    core: true,
+    careerTags: ['Núcleo Comum'],
   },
-  '18': { block: 'final', blockLabel: 'Redação & Reta Final', weight: 'Simulados & TAF' },
+  '18': {
+    block: 'final',
+    blockLabel: 'Redação & Reta Final',
+    weight: 'Simulados & TAF',
+    core: true,
+    careerTags: ['Núcleo Comum'],
+  },
+  '19': {
+    block: 'juridico',
+    blockLabel: 'Jurídico',
+    weight: 'Núcleo · PM / PP / GM / PF',
+    core: true,
+    careerTags: ['Núcleo Comum', 'PPCE', 'PMCE', 'GM'],
+  },
+  '20': {
+    block: 'especificas',
+    blockLabel: 'Específicas',
+    weight: 'PPCE · Lei 7.210/84',
+    core: false,
+    careerTags: ['PPCE'],
+  },
+  '21': {
+    block: 'especificas',
+    blockLabel: 'Específicas',
+    weight: 'PMCE · CPM / Estatuto CE',
+    core: false,
+    careerTags: ['PMCE'],
+  },
+  '22': {
+    block: 'especificas',
+    blockLabel: 'Específicas',
+    weight: 'GM · Lei 13.022 + CTB',
+    core: false,
+    careerTags: ['GM'],
+  },
 };
 
 export const DEFAULT_MODULE_META: ModuleMeta = {
   block: 'base',
   blockLabel: 'Base',
   weight: 'Curso',
+  core: false,
+  careerTags: [],
 };
 
 export const BLOCK_METRICS: { id: BlockId; name: string }[] = [
-  { id: 'juridico', name: 'Jurídico (50q)' },
-  { id: 'basicas', name: 'Básicas (30q)' },
-  { id: 'especificas', name: 'Específicas (20q)' },
+  { id: 'juridico', name: 'Jurídico' },
+  { id: 'basicas', name: 'Básicas' },
+  { id: 'especificas', name: 'Específicas' },
   { id: 'base', name: 'Base & Método' },
 ];
 
-export const HOME_BLOCK_TABS: { id: BlockFilter; label: string }[] = [
-  { id: 'all', label: 'Todos (19)' },
-  { id: 'base', label: 'Base (03)' },
-  { id: 'basicas', label: 'Básicas · 30q (03)' },
-  { id: 'juridico', label: 'Jurídico · 50q (07)' },
-  { id: 'especificas', label: 'Específicas · 20q (04)' },
-  { id: 'final', label: 'Discursiva & TAF (02)' },
-];
+const padCount = (count: number) => String(count).padStart(2, '0');
 
-export const EDITAL_BLOCK_TABS: { id: BlockFilter; label: string }[] = [
-  { id: 'all', label: 'Todos' },
-  { id: 'juridico', label: 'Jurídico (50q)' },
-  { id: 'basicas', label: 'Básicas (30q)' },
-  { id: 'especificas', label: 'Específicas (20q)' },
-  { id: 'base', label: 'Base (0–2)' },
-  { id: 'final', label: 'Redação & TAF' },
-];
+export const buildHomeBlockTabs = (
+  modulos: StudyModule[],
+): { id: BlockFilter; label: string }[] => {
+  const count = (block: BlockId) =>
+    modulos.filter((modulo) => modulo.meta.block === block).length;
+  const tabs: { id: BlockFilter; label: string }[] = [
+    { id: 'all', label: `Todos (${padCount(modulos.length)})` },
+    { id: 'base', label: `Base (${padCount(count('base'))})` },
+    { id: 'basicas', label: `Básicas (${padCount(count('basicas'))})` },
+    { id: 'juridico', label: `Jurídico (${padCount(count('juridico'))})` },
+  ];
+  if (count('especificas') > 0) {
+    tabs.push({
+      id: 'especificas',
+      label: `Específicas (${padCount(count('especificas'))})`,
+    });
+  }
+  if (count('final') > 0) {
+    tabs.push({
+      id: 'final',
+      label: `Discursiva & TAF (${padCount(count('final'))})`,
+    });
+  }
+  return tabs;
+};
+
+export const buildEditalBlockTabs = (
+  modulos: StudyModule[],
+): { id: BlockFilter; label: string }[] => {
+  const hasBlock = (block: BlockId) =>
+    modulos.some((modulo) => modulo.meta.block === block);
+  const tabs: { id: BlockFilter; label: string }[] = [
+    { id: 'all', label: 'Todos' },
+    { id: 'juridico', label: 'Jurídico' },
+    { id: 'basicas', label: 'Básicas' },
+  ];
+  if (hasBlock('especificas')) {
+    tabs.push({ id: 'especificas', label: 'Específicas' });
+  }
+  if (hasBlock('base')) {
+    tabs.push({ id: 'base', label: 'Base (0–2)' });
+  }
+  if (hasBlock('final')) {
+    tabs.push({ id: 'final', label: 'Redação & TAF' });
+  }
+  return tabs;
+};

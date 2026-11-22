@@ -17,13 +17,25 @@ describe('Telas de estudo', () => {
     const user = userEvent.setup();
     openRoute('#/edital');
     const total = document.querySelectorAll('.edital-module-block').length;
-    await user.click(screen.getByRole('button', { name: 'Jurídico (50q)' }));
+    await user.click(screen.getByRole('button', { name: 'Jurídico' }));
     expect(document.querySelectorAll('.edital-module-block').length).toBeLessThan(total);
     await user.type(
       screen.getByLabelText('Filtrar matéria ou tópico'),
       'zzz-sem-resultado',
     );
     expect(document.querySelectorAll('.edital-module-block')).toHaveLength(0);
+  });
+
+  it('alterna a carreira-alvo no painel e filtra módulos e barra lateral', async () => {
+    const user = userEvent.setup();
+    openRoute('#/');
+    expect(document.querySelectorAll('.module-cell')).toHaveLength(23);
+    const selector = screen.getByRole('group', { name: 'Carreira-alvo' });
+    await user.click(within(selector).getByRole('button', { name: 'PMCE' }));
+    expect(document.querySelectorAll('.module-cell')).toHaveLength(17);
+    expect(screen.getByText('TRILHA · PMCE')).toBeInTheDocument();
+    await user.click(screen.getByRole('button', { name: 'Ver todas' }));
+    expect(document.querySelectorAll('.module-cell')).toHaveLength(23);
   });
 
   it('marca ciclo de revisão pela matriz do edital', async () => {

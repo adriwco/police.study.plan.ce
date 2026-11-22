@@ -2,15 +2,18 @@ import { CSSProperties, useState } from 'react';
 
 import { Link } from 'react-router-dom';
 
-import { EDITAL_BLOCK_TABS } from '@/constants/moduleMeta';
+import { CAREER_MAP } from '@/constants/careers';
+import { buildEditalBlockTabs } from '@/constants/moduleMeta';
 import { ROUTES } from '@/constants/navigation';
 import { REVISION_CHIPS } from '@/constants/revisionCycles';
+import { usePreferences } from '@/contexts/PreferencesContext';
 import { useStudy } from '@/contexts/StudyContext';
 import { useDocumentTitle } from '@/hooks/useDocumentTitle';
 import BlockTabs from '@/modules/study/components/BlockTabs/BlockTabs';
+import CareerSelector from '@/modules/study/components/CareerSelector/CareerSelector';
 import SectionBar from '@/modules/study/components/SectionBar/SectionBar';
-import { catalog } from '@/service/catalogService';
-import { BlockFilter } from '@/types/study';
+import { filterCatalogByCareer, getModuleWeight } from '@/service/catalogService';
+import { BlockFilter, CareerId } from '@/types/study';
 import { moduleProgress } from '@/utils/studyMetrics';
 
 const doneDotStyle = (isDone: boolean): CSSProperties => ({
@@ -20,13 +23,25 @@ const doneDotStyle = (isDone: boolean): CSSProperties => ({
 });
 
 const EditalScreen = () => {
-  useDocumentTitle('Edital Verticalizado PCCE · Controle de Tópicos e Revisões');
+  const { career, setCareer } = usePreferences();
+  const activeCareer = CAREER_MAP[career];
+  const activeCatalog = filterCatalogByCareer(career);
+  useDocumentTitle(
+    `Edital Verticalizado · ${activeCareer.label} — Controle de Tópicos e Revisões`,
+  );
   const [blockFilter, setBlockFilter] = useState<BlockFilter>('all');
   const [search, setSearch] = useState('');
   const { feitas, revisoes, notas, toggleCompleted, toggleRevision } = useStudy();
   const query = search.toLowerCase();
 
-  const filteredModules = catalog.modulos.filter((modulo) => {
+  const handleCareerChange = (next: CareerId) => {
+    setCareer(next);
+    setBlockFilter('all');
+  };
+
+  const editalBlockTabs = buildEditalBlockTabs(activeCatalog.modulos);
+
+  const filteredModules = activeCatalog.modulos.filter((modulo) => {
     if (blockFilter !== 'all' && modulo.meta.block !== blockFilter) return false;
     if (!query) return true;
     return (
@@ -39,7 +54,7 @@ const EditalScreen = () => {
     <div className="page-container">
       <SectionBar
         className="mt-0"
-        kicker="MATRIZ PROGRAMÁTICA"
+        kicker={`MATRIZ PROGRAMÁTICA · ${activeCareer.label.toUpperCase()}`}
         title="Edital Verticalizado e Ciclos de Revisão (R1 · R2 · R3)"
       >
         <input
@@ -53,8 +68,10 @@ const EditalScreen = () => {
         />
       </SectionBar>
 
+      <CareerSelector value={career} onChange={handleCareerChange} className="mb-3" />
+
       <BlockTabs
-        tabs={EDITAL_BLOCK_TABS}
+        tabs={editalBlockTabs}
         value={blockFilter}
         onChange={setBlockFilter}
         label="Filtrar edital por bloco"
@@ -75,7 +92,9 @@ const EditalScreen = () => {
                 <div className="flex flex-wrap items-baseline gap-2.5">
                   <span className="module-index">MÓD. {modulo.id}</span>
                   <strong className="text-base">{modulo.titulo}</strong>
-                  <span className="module-weight-tag">{modulo.meta.weight}</span>
+                  <span className="module-weight-tag">
+                    {getModuleWeight(modulo, career)}
+                  </span>
                 </div>
                 <div className="font-mono text-[0.74rem] tabular-nums">
                   {progress.done}/{progress.total} ({progress.pct}%)

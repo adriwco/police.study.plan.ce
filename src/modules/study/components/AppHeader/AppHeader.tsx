@@ -2,13 +2,14 @@ import { useRef } from 'react';
 
 import { Link } from 'react-router-dom';
 
+import { CAREER_MAP } from '@/constants/careers';
 import { ROUTES } from '@/constants/navigation';
 import { useOverlay } from '@/contexts/OverlayContext';
 import { usePomodoro } from '@/contexts/PomodoroContext';
 import { usePreferences } from '@/contexts/PreferencesContext';
 import { useStudy } from '@/contexts/StudyContext';
 import ProgressTrack from '@/modules/study/components/ProgressTrack/ProgressTrack';
-import { catalog } from '@/service/catalogService';
+import { filterCatalogByCareer } from '@/service/catalogService';
 import { formatSeconds } from '@/utils/dateUtils';
 import { calculateStreak, overallProgress } from '@/utils/studyMetrics';
 
@@ -26,12 +27,15 @@ const AppHeader = () => {
     toggleCinema,
     soundOn,
     toggleSound,
+    career,
   } = usePreferences();
   const { open } = useOverlay();
   const { feitas, dias } = useStudy();
   const pomodoro = usePomodoro();
 
-  const progress = overallProgress(catalog.lista, feitas);
+  const activeCatalog = filterCatalogByCareer(career);
+  const activeCareer = CAREER_MAP[career];
+  const progress = overallProgress(activeCatalog.lista, feitas);
   const { streak } = calculateStreak(dias);
   const isDark = theme === 'dark';
   const timeLabel = formatSeconds(pomodoro.secondsLeft);
@@ -60,12 +64,12 @@ const AppHeader = () => {
           aria-label="Ir para o painel inicial"
         >
           <span className="brand-mark" aria-hidden="true">
-            PC
+            CE
           </span>
           <div className="brand-titles">
-            <span className="brand-title">PCCE.ESTUDO</span>
+            <span className="brand-title">POLÍCIA.CE</span>
             <span className="brand-subtitle">
-              CEV/UECE · {catalog.lista.length} Aulas
+              {activeCareer.shortLabel} · {activeCatalog.lista.length} Aulas
             </span>
           </div>
         </Link>

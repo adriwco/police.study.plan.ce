@@ -4,15 +4,42 @@ import { DEFAULT_MODULE_META, MODULE_META } from '@/constants/moduleMeta';
 import {
   buildCatalog,
   catalog,
+  filterCatalogByCareer,
   findLesson,
   findNeighbourLessons,
+  getModuleWeight,
 } from '@/service/catalogService';
 
 describe('catalogService', () => {
-  it('carrega a trilha real com 19 módulos e metadados de bloco', () => {
-    expect(catalog.modulos).toHaveLength(19);
+  it('carrega a trilha real com 23 módulos e metadados de bloco', () => {
+    expect(catalog.modulos).toHaveLength(23);
     expect(catalog.modulos[6].meta).toEqual(MODULE_META['06']);
-    expect(catalog.lista.length).toBeGreaterThan(0);
+    expect(catalog.modulos[19].id).toBe('19');
+    expect(catalog.lista).toHaveLength(295);
+  });
+
+  it('filtra o catálogo por carreira e aplica pesos específicos', () => {
+    const nucleo = filterCatalogByCareer('nucleo');
+    expect(nucleo.modulos.map((modulo) => modulo.id)).toContain('19');
+    expect(nucleo.modulos.map((modulo) => modulo.id)).not.toContain('20');
+
+    const ppce = filterCatalogByCareer('ppce');
+    expect(ppce.modulos.map((modulo) => modulo.id)).toContain('20');
+    expect(ppce.modulos.map((modulo) => modulo.id)).not.toContain('21');
+
+    const pmce = filterCatalogByCareer('pmce');
+    expect(pmce.modulos.map((modulo) => modulo.id)).toContain('21');
+    expect(pmce.modulos.map((modulo) => modulo.id)).not.toContain('22');
+
+    const gm = filterCatalogByCareer('gm');
+    expect(gm.modulos.map((modulo) => modulo.id)).toContain('22');
+    expect(gm.modulos.map((modulo) => modulo.id)).not.toContain('13');
+
+    const pcce = filterCatalogByCareer('pcce');
+    expect(pcce.modulos).toHaveLength(19);
+    const mod12 = pcce.modulos.find((modulo) => modulo.id === '12')!;
+    expect(getModuleWeight(mod12, 'pcce')).toBe('10 questões · Desempate');
+    expect(getModuleWeight(mod12, 'pmce')).toBe('Constituição do Ceará');
   });
 
   it('usa metadado padrão para módulo desconhecido e numera aulas no módulo', () => {

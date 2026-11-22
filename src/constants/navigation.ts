@@ -17,7 +17,7 @@ export const SIDEBAR_SECTIONS = [
     counter: 'revisions',
   },
   { index: '04', label: 'Caderno de Notas', to: ROUTES.notebook, counter: 'notes' },
-  { index: '05', label: 'Guia Diretor PCCE', to: ROUTES.guide, counter: null },
+  { index: '05', label: 'Guia de Estudos', to: ROUTES.guide, counter: null },
 ] as const;
 
 export const FONT_SCALE_LABELS = {

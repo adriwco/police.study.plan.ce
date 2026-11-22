@@ -9,11 +9,12 @@ import React, {
 
 import { flushSync } from 'react-dom';
 
+import { CAREER_MAP, DEFAULT_CAREER, isCareerId } from '@/constants/careers';
 import { FONT_SCALE_LABELS, FONT_SCALE_ORDER } from '@/constants/navigation';
 import { STORAGE_KEYS } from '@/constants/storageKeys';
 import { useToast } from '@/contexts/ToastContext';
 import { usePersistentState } from '@/hooks/usePersistentState';
-import { FontScale, Theme } from '@/types/study';
+import { CareerId, FontScale, Theme } from '@/types/study';
 import { playProjectorRoll, playWhoosh } from '@/utils/cinemaSound';
 import { canUseViewTransition } from '@/utils/motion';
 
@@ -22,6 +23,8 @@ interface PreferencesContextProps {
   fontScale: FontScale;
   focusMode: boolean;
   menuOpen: boolean;
+  career: CareerId;
+  setCareer: (career: CareerId) => void;
   toggleTheme: (origin?: HTMLElement | null) => void;
   cycleFontScale: () => void;
   toggleFocusMode: () => void;
@@ -55,6 +58,11 @@ export const PreferencesProvider: React.FC<{ children: React.ReactNode }> = ({
   );
   const [cinemaMode, setCinemaMode] = usePersistentState(STORAGE_KEYS.cinemaMode, true);
   const [soundOn, setSoundOn] = usePersistentState(STORAGE_KEYS.cinemaSound, false);
+  const [career, setCareerState] = usePersistentState<CareerId>(
+    STORAGE_KEYS.career,
+    DEFAULT_CAREER,
+    (stored) => (isCareerId(stored) ? stored : DEFAULT_CAREER),
+  );
   const [focusMode, setFocusMode] = useState(false);
   const [menuOpen, setMenuOpen] = useState(false);
 
@@ -122,6 +130,15 @@ export const PreferencesProvider: React.FC<{ children: React.ReactNode }> = ({
     toast(enabled ? 'Som cinematográfico ligado' : 'Som cinematográfico desligado');
   }, [setSoundOn, soundOn, toast]);
 
+  const setCareer = useCallback(
+    (next: CareerId) => {
+      if (next === career || !isCareerId(next)) return;
+      setCareerState(next);
+      toast(`Trilha ativa: ${CAREER_MAP[next].label}`);
+    },
+    [career, setCareerState, toast],
+  );
+
   const toggleMenu = useCallback(() => setMenuOpen((open) => !open), []);
 
   const value = useMemo(
@@ -130,6 +147,8 @@ export const PreferencesProvider: React.FC<{ children: React.ReactNode }> = ({
       fontScale,
       focusMode,
       menuOpen,
+      career,
+      setCareer,
       toggleTheme,
       cycleFontScale,
       toggleFocusMode,
@@ -145,6 +164,8 @@ export const PreferencesProvider: React.FC<{ children: React.ReactNode }> = ({
       fontScale,
       focusMode,
       menuOpen,
+      career,
+      setCareer,
       toggleTheme,
       cycleFontScale,
       toggleFocusMode,

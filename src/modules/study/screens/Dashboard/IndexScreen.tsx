@@ -2,16 +2,19 @@ import { CSSProperties, useRef, useState } from 'react';
 
 import { Link } from 'react-router-dom';
 
-import { BLOCK_METRICS, HOME_BLOCK_TABS } from '@/constants/moduleMeta';
+import { CAREER_MAP } from '@/constants/careers';
+import { BLOCK_METRICS, buildHomeBlockTabs } from '@/constants/moduleMeta';
 import { ROUTES } from '@/constants/navigation';
 import { useOverlay } from '@/contexts/OverlayContext';
 import { usePomodoro } from '@/contexts/PomodoroContext';
+import { usePreferences } from '@/contexts/PreferencesContext';
 import { useStudy } from '@/contexts/StudyContext';
 import { useCinemaActive } from '@/hooks/useCinemaActive';
 import { useDashboardIntro } from '@/hooks/useDashboardIntro';
 import { useDocumentTitle } from '@/hooks/useDocumentTitle';
 import { useScrollScene } from '@/hooks/useScrollScene';
 import BlockTabs from '@/modules/study/components/BlockTabs/BlockTabs';
+import CareerSelector from '@/modules/study/components/CareerSelector/CareerSelector';
 import CinematicShader from '@/modules/study/components/CinematicShader/CinematicShader';
 import ProgressTrack from '@/modules/study/components/ProgressTrack/ProgressTrack';
 import RevealWords from '@/modules/study/components/RevealWords/RevealWords';
@@ -19,8 +22,8 @@ import RevisionItem from '@/modules/study/components/RevisionItem/RevisionItem';
 import SectionBar from '@/modules/study/components/SectionBar/SectionBar';
 import { buildDashboardScene } from '@/modules/study/scenes/dashboardScene';
 import MetricNumber from '@/modules/study/screens/Dashboard/MetricNumber';
-import { catalog } from '@/service/catalogService';
-import { BlockFilter, PomodoroMode } from '@/types/study';
+import { filterCatalogByCareer, getModuleWeight } from '@/service/catalogService';
+import { BlockFilter, CareerId, PomodoroMode } from '@/types/study';
 import { formatBrDate, formatSeconds } from '@/utils/dateUtils';
 import {
   calculateStreak,
@@ -37,16 +40,23 @@ const POMODORO_MODES: { mode: PomodoroMode; label: string }[] = [
 ];
 
 const DashboardScreen = () => {
-  useDocumentTitle('PCCE · Plano de Estudos — Oficial Investigador');
   const [blockFilter, setBlockFilter] = useState<BlockFilter>('all');
   const sceneRef = useRef<HTMLDivElement>(null);
   const cinemaActive = useCinemaActive();
-  useScrollScene(sceneRef, buildDashboardScene, blockFilter);
+  const { career, setCareer } = usePreferences();
+  const activeCareer = CAREER_MAP[career];
+  const { lista, modulos } = filterCatalogByCareer(career);
+  useDocumentTitle(`${activeCareer.label} · Plano de Estudos — Segurança Pública CE`);
+  useScrollScene(sceneRef, buildDashboardScene, `${career}:${blockFilter}`);
   const playIntro = useDashboardIntro();
   const { feitas, dias, revisoes, ultimaAula, toggleRevision } = useStudy();
   const { open } = useOverlay();
   const pomodoro = usePomodoro();
-  const { lista, modulos } = catalog;
+
+  const handleCareerChange = (next: CareerId) => {
+    setCareer(next);
+    setBlockFilter('all');
+  };
 
   const progress = overallProgress(lista, feitas);
   const nextUnfinished =
@@ -62,8 +72,10 @@ const DashboardScreen = () => {
       (aula) => aula.arquivo && aula.modulo.meta.block === block.id,
     );
     const done = lessons.filter((aula) => feitas[aula.id]).length;
-    return { ...block, pct: percentOf(done, lessons.length) };
-  });
+    return { ...block, total: lessons.length, pct: percentOf(done, lessons.length) };
+  }).filter((block) => block.total > 0);
+
+  const homeBlockTabs = buildHomeBlockTabs(modulos);
 
   const filteredModules = modulos.filter(
     (modulo) => blockFilter === 'all' || modulo.meta.block === blockFilter,
@@ -79,7 +91,7 @@ const DashboardScreen = () => {
           {cinemaActive ? <CinematicShader /> : null}
           <div>
             <div className="eyebrow-mono">
-              POLÍCIA CIVIL DO CEARÁ · OFICIAL INVESTIGADOR · {lista.length} AULAS
+              {activeCareer.eyebrow} · {lista.length} AULAS
             </div>
             <h1 id="hero-title" className="editorial-headline">
               <RevealWords text="Formação jurídica e exata" />{' '}
@@ -87,17 +99,18 @@ const DashboardScreen = () => {
                 <RevealWords text="do zero absoluto." startIndex={4} />
               </em>
             </h1>
-            <p className="editorial-lead">
-              Estrutura progressiva de {modulos.length} módulos desenhada para quem nunca
-              estudou Direito, Matemática ou Raciocínio Lógico. Cada tópico avança da
-              intuição prática até a letra da lei e o padrão da banca CEV/UECE.
-            </p>
+            <p className="editorial-lead">{activeCareer.description}</p>
+            <CareerSelector
+              value={career}
+              onChange={handleCareerChange}
+              className="mt-4"
+            />
           </div>
           <div className="resume-strip">
             <div>
               <span className="resume-meta-label">
                 PRÓXIMA LEITURA · MÓDULO {resumeTarget?.modulo.id ?? '00'} (
-                {resumeTarget?.modulo.meta.weight ?? ''})
+                {resumeTarget ? getModuleWeight(resumeTarget.modulo, career) : ''})
               </span>
               <div className="resume-lesson-name">
                 {resumeTarget
@@ -258,11 +271,11 @@ const DashboardScreen = () => {
 
       <SectionBar
         kicker="ÍNDICE GERAL DO CURSO"
-        title="Sequência de Módulos e Pesos do Edital"
+        title={`Sequência de Módulos · ${activeCareer.label}`}
         as="h2"
       >
         <BlockTabs
-          tabs={HOME_BLOCK_TABS}
+          tabs={homeBlockTabs}
           value={blockFilter}
           onChange={setBlockFilter}
           label="Filtrar módulos por bloco"
@@ -285,7 +298,9 @@ const DashboardScreen = () => {
               <div>
                 <div className="module-cell-top">
                   <span className="module-index">MÓD. {modulo.id}</span>
-                  <span className="module-weight-tag">{modulo.meta.weight}</span>
+                  <span className="module-weight-tag">
+                    {getModuleWeight(modulo, career)}
+                  </span>
                 </div>
                 <h3 className="module-cell-title">{modulo.titulo}</h3>
                 <p className="module-cell-desc">{modulo.descricao}</p>

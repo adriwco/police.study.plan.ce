@@ -40,4 +40,18 @@ describe('PreferencesContext', () => {
     const { result } = renderHook(() => usePreferences(), { wrapper });
     expect(result.current.cinemaMode).toBe(false);
   });
+
+  it('inicia na trilha completa e persiste a carreira escolhida', () => {
+    const { result } = renderHook(() => usePreferences(), { wrapper });
+    expect(result.current.career).toBe('todas');
+    act(() => result.current.setCareer('pmce'));
+    expect(result.current.career).toBe('pmce');
+    expect(localStorage.getItem('pcce.carreira')).toBe('"pmce"');
+  });
+
+  it('ignora carreira inválida salva no armazenamento', () => {
+    localStorage.setItem('pcce.carreira', '"invalida"');
+    const { result } = renderHook(() => usePreferences(), { wrapper });
+    expect(result.current.career).toBe('todas');
+  });
 });

@@ -70,8 +70,8 @@ export const buildCommandItems = ({
     },
     {
       key: 'go-guide',
-      title: 'Guia Diretor PCCE',
-      sub: 'Estratégia, ciclos, edital e TAF',
+      title: 'Guia de Estudos',
+      sub: 'Estratégia multicarreiras, ciclos, editais e TAF',
       path: ROUTES.guide,
     },
     {

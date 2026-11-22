@@ -11,6 +11,7 @@ export const STORAGE_KEYS = {
   fontScale: 'pcce.escalaFonte',
   cinemaMode: 'pcce.cinema',
   cinemaSound: 'pcce.somCinema',
+  career: 'pcce.carreira',
   notePrefix: 'pcce.nota.',
 } as const;
 
